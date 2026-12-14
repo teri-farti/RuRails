@@ -1,0 +1,15 @@
+{
+  "properties": {
+    "ExplorerIconContent": {
+      "Content": "None"
+    },
+    "SerializedOverrides": {
+      "BinaryString": ""
+    },
+    "CanBeDropped": false,
+    "SlimNormalizationData": {
+      "SharedString": ""
+    }
+  },
+  "className": "Tool"
+}

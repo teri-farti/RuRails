@@ -1,0 +1,26 @@
+{
+  "className": "Atmosphere",
+  "properties": {
+    "Color": [
+      0.38823533058166504,
+      0.0,
+      0.5803921818733215
+    ],
+    "SerializedOverrides": {
+      "BinaryString": ""
+    },
+    "StartDistance": {
+      "Float32": 0.0
+    },
+    "Haze": 1.6200000047683716,
+    "Glare": 0.6299999952316284,
+    "Offset": 1.0,
+    "SourceAssetId": 6717008670.0,
+    "Decay": [
+      0.6784313917160034,
+      0.6784313917160034,
+      0.6784313917160034
+    ],
+    "Density": 0.5770000219345093
+  }
+}

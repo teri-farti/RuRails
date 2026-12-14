@@ -1,0 +1,29 @@
+{
+  "properties": {
+    "ExplorerIconContent": {
+      "Content": "None"
+    },
+    "SerializedOverrides": {
+      "BinaryString": ""
+    },
+    "CanBeDropped": false,
+    "SlimNormalizationData": {
+      "SharedString": ""
+    },
+    "Grip": [
+      -0.0009765625,
+      -9.5367431640625e-7,
+      0.06005859375,
+      -0.013264289125800133,
+      6.073611302781501e-8,
+      -0.9999120235443115,
+      -5.090780419436669e-8,
+      1.0,
+      6.141677033610904e-8,
+      0.9999120235443115,
+      5.171797567982139e-8,
+      -0.013264289125800133
+    ]
+  },
+  "className": "Tool"
+}

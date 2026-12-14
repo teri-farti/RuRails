@@ -1,0 +1,21 @@
+{
+  "properties": {
+    "SourceAssetId": 857927023.0,
+    "ExplorerIconContent": {
+      "Content": "None"
+    },
+    "IconTint": {
+      "Color3": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Capabilities": {
+      "SecurityCapabilities": 17179806464
+    },
+    "SerializedOverrides": {
+      "BinaryString": ""
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "className": "Sky",
+  "properties": {
+    "SerializedOverrides": {
+      "BinaryString": ""
+    },
+    "SkyboxDownContent": "http://www.roblox.com/asset/?id=225469349",
+    "MoonTextureContent": "rbxassetid://1289092327",
+    "SkyboxLeftContent": "http://www.roblox.com/asset/?id=225469364",
+    "SkyboxRightContent": "http://www.roblox.com/asset/?id=225469372",
+    "MoonAngularSize": 15.0,
+    "SkyboxUpContent": "http://www.roblox.com/asset/?id=225469380",
+    "SourceAssetId": 8262192867.0,
+    "SkyboxBackContent": "http://www.roblox.com/asset/?id=225469345",
+    "SkyboxFrontContent": "http://www.roblox.com/asset/?id=225469359"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "className": "ColorCorrectionEffect",
+  "properties": {
+    "SerializedOverrides": {
+      "BinaryString": ""
+    },
+    "Contrast": 0.20000000298023224,
+    "ColorLutContent": {
+      "Content": "None"
+    },
+    "SourceAssetId": 8262192867.0,
+    "TintColor": [
+      0.9333333969116211,
+      0.9411765336990356,
+      1.0
+    ],
+    "ColorLutIntensity": {
+      "Float32": 1.0
+    }
+  }
+}

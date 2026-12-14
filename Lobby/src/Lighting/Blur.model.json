@@ -1,0 +1,11 @@
+{
+  "className": "BlurEffect",
+  "properties": {
+    "SerializedOverrides": {
+      "BinaryString": ""
+    },
+    "Size": 2.0,
+    "SourceAssetId": 8262192867.0,
+    "Enabled": false
+  }
+}

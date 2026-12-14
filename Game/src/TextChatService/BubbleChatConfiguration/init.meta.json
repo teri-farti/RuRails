@@ -1,0 +1,16 @@
+{
+  "properties": {
+    "FontFace": {
+      "family": "rbxasset://fonts/families/BuilderSans.json",
+      "weight": "Medium",
+      "style": "Normal",
+      "cachedFaceId": "rbxasset://fonts/BuilderSans-Medium.otf"
+    },
+    "Font": "BuilderSansMedium",
+    "TextSize": 20.0,
+    "SerializedOverrides": {
+      "BinaryString": ""
+    }
+  },
+  "className": "BubbleChatConfiguration"
+}

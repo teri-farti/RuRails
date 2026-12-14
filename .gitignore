@@ -1,0 +1,16 @@
+.local/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.log
+*.tmp
+*.rbxl
+*.rbxlx
+sourcemap.json
+.rbxsync-trash/
+.vscode/
+__pycache__/

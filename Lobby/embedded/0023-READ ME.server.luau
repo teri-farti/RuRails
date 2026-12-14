@@ -1,0 +1,3 @@
+-- Place In StarterPlayerScripts!
+-- Note, this was not made by me, I am not certain who made this as this was reuploaded many times by different people.
+-- This is included strictly for visual FXs

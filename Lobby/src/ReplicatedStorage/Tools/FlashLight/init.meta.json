@@ -1,0 +1,56 @@
+{
+  "properties": {
+    "ExplorerIconContent": {
+      "Content": "None"
+    },
+    "SerializedOverrides": {
+      "BinaryString": ""
+    },
+    "WorldPivotData": {
+      "OptionalCFrame": {
+        "position": [
+          22.7338,
+          16.460136,
+          12.930792
+        ],
+        "orientation": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ]
+      }
+    },
+    "CanBeDropped": false,
+    "SourceAssetId": 7167095234.0,
+    "Grip": [
+      -0.6968536376953125,
+      0.0,
+      0.10378360748291016,
+      -0.047174807637929916,
+      1.4680038518122274e-8,
+      -0.9988867044448853,
+      1.3585014357886394e-7,
+      1.0,
+      8.280553132067325e-9,
+      0.9988867044448853,
+      -1.3530828368857328e-7,
+      -0.047174807637929916
+    ],
+    "SlimNormalizationData": {
+      "SharedString": ""
+    }
+  },
+  "className": "Tool"
+}

@@ -1,0 +1,12 @@
+{
+  "className": "DepthOfFieldEffect",
+  "properties": {
+    "SerializedOverrides": {
+      "BinaryString": ""
+    },
+    "FarIntensity": 0.4950000047683716,
+    "InFocusRadius": 50.0,
+    "NearIntensity": 1.0,
+    "FocusDistance": 46.84000015258789
+  }
+}
