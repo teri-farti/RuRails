@@ -53,15 +53,6 @@ RuRails/
 └── LICENSE
 ```
 
-| Place | Rojo port | Default synchronization |
-| --- | ---: | --- |
-| Lobby | 34875 | Scripts and client queue controller |
-| Game | 34874 | Gameplay scripts, modules and loading controller |
-
-Default profiles synchronize code only. World geometry, tools and UI instances remain in Studio. The lobby's editable menu templates are `StarterGui.TpGUi` and `StarterGui.exGUi`; the game loading artwork remains in `ReplicatedStorage.GUI.Loading`.
-
-Exported `.rbxm` files preserve model hierarchies, including duplicate child names. Embedded manifests map each script instance to its canonical Luau source in `shared/` or `embedded/`. Export inventories describe the original import (128 lobby scripts and 517 game scripts), rather than the current refactored script count.
-
 ---
 
 ## Support my projects
