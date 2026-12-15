@@ -3,19 +3,12 @@ local ReplicatedFirst=game:GetService("ReplicatedFirst")
 local ContentProvider=game:GetService("ContentProvider")
 local TweenService=game:GetService("TweenService")
 local player=Players.LocalPlayer
-local gui=Instance.new("ScreenGui")
-gui.Name="RuRailsLoading";gui.IgnoreGuiInset=true;gui.ResetOnSpawn=false;gui.DisplayOrder=1000
-local background=Instance.new("Frame");background.Size=UDim2.fromScale(1,1)
-background.BackgroundColor3=Color3.fromRGB(14,22,31);background.BorderSizePixel=0;background.Parent=gui
-local label=Instance.new("TextLabel");label.Size=UDim2.new(1,-40,0,48)
-label.AnchorPoint=Vector2.new(0.5,0.5);label.Position=UDim2.fromScale(0.5,0.48)
-label.BackgroundTransparency=1;label.Font=Enum.Font.GothamMedium;label.TextSize=20
-label.TextColor3=Color3.fromRGB(235,241,247);label.Text="Подключение к миру…";label.Parent=background
-local track=Instance.new("Frame");track.AnchorPoint=Vector2.new(0.5,0.5)
-track.Position=UDim2.fromScale(0.5,0.55);track.Size=UDim2.new(0.6,0,0,5)
-track.BackgroundColor3=Color3.fromRGB(37,49,63);track.BorderSizePixel=0;track.Parent=background
-local fill=Instance.new("Frame");fill.Size=UDim2.fromScale(0,1)
-fill.BackgroundColor3=Color3.fromRGB(72,187,154);fill.BorderSizePixel=0;fill.Parent=track
+-- Keep the original art, layout and typography from the game's GUI template.
+local gui=game.ReplicatedStorage:WaitForChild("GUI"):WaitForChild("Loading"):Clone()
+gui.Name="RuRailsLoading";gui.Enabled=true;gui.ResetOnSpawn=false;gui.DisplayOrder=1000
+local background=gui:WaitForChild("Frame")
+local label=background:FindFirstChildWhichIsA("TextLabel",true)
+label.Text="Loading..."
 gui.Parent=player:WaitForChild("PlayerGui")
 ReplicatedFirst:RemoveDefaultLoadingScreen()
 if not game:IsLoaded() then game.Loaded:Wait() end
@@ -65,7 +58,7 @@ local ok=pcall(function()
 		ContentProvider:PreloadAsync(batch,function(_,status)
 			if status~=Enum.AssetFetchStatus.Success then failed+=1 end
 		end)
-		completed+=#batch;fill.Size=UDim2.fromScale(completed/math.max(1,total),1)
+		completed+=#batch
 		label.Text=string.format("Загрузка ресурсов: %d / %d",completed,total)
 		task.wait()
 	end
@@ -73,6 +66,6 @@ end)
 player:SetAttribute("RR_LoadingFailedAssets",failed)
 player:SetAttribute("RR_LoadingFetchFinished",ok)
 player:SetAttribute("RR_LoadingComplete",true)
-label.Text="Готово";fill.Size=UDim2.fromScale(1,1)
+label.Text="Готово"
 local fade=TweenService:Create(background,TweenInfo.new(0.25),{BackgroundTransparency=1})
-label.Visible=false;track.Visible=false;fade:Play();fade.Completed:Wait();gui:Destroy()
+label.Visible=false;fade:Play();fade.Completed:Wait();gui:Destroy()

@@ -24,7 +24,10 @@ function Input.Start(character)
 	end
 	local function runChanged() sprintRemote:FireServer(sprintKeys or sprintButton) end
 	local function dispatch(name)
-		if name == "E" then if held or target then action:FireServer("Use",held or target) end
+		if name=="NextTip" then
+			local education=player.PlayerGui:FindFirstChild("Education")
+			if education and education.Enabled then action:FireServer("NextTip") end
+		elseif name == "E" then if held or target then action:FireServer("Use",held or target) end
 		elseif name == "Z" then if held or target then action:FireServer("Mount",held or target); release() end
 		elseif name == "Del" then action:FireServer("DropTool")
 		elseif name == "R" then
@@ -43,6 +46,7 @@ function Input.Start(character)
 		elseif input.KeyCode == Enum.KeyCode.E then dispatch("E")
 		elseif input.KeyCode == Enum.KeyCode.Z then dispatch("Z")
 		elseif input.KeyCode == Enum.KeyCode.R then dispatch("R")
+		elseif input.KeyCode == Enum.KeyCode.N then dispatch("NextTip")
 		elseif input.KeyCode == Enum.KeyCode.Backspace then dispatch("Del")
 		elseif input.UserInputType == Enum.UserInputType.MouseButton1 and target and not character:FindFirstChildOfClass("Tool") then
 			held = target; pressedDrag = true; action:FireServer("Grab",target)
@@ -66,7 +70,7 @@ function Input.Start(character)
 		if not button:IsA("GuiButton") or bound[button] then return end
 		if button:GetAttribute("RR_TutorialButton") or (button.Name=="NextTip" and button:FindFirstAncestor("Education")) then
 			bound[button] = true
-			connect(button.Activated,function() action:FireServer("NextTip") end)
+			connect(button.Activated,function() dispatch("NextTip") end)
 			return
 		end
 		local panel = button:FindFirstAncestor("Button")

@@ -20,10 +20,17 @@ local function added(player)
 	nextButton.Name="NextTip"; nextButton.Size=UDim2.fromOffset(260,42)
 	nextButton.ZIndex=10
 	nextButton.AnchorPoint=Vector2.new(0.5,1); nextButton.Position=UDim2.new(0.5,0,1,-24)
-	nextButton.BackgroundColor3=Color3.fromRGB(34,112,89); nextButton.TextColor3=Color3.new(1,1,1)
-	nextButton.Font=Enum.Font.GothamMedium;nextButton.TextSize=16
+	local panel=game.StarterGui:FindFirstChild("Button")
+	local style=panel and panel:FindFirstChild("E",true)
+	nextButton.BackgroundColor3=style and style.BackgroundColor3 or Color3.fromRGB(0,200,255)
+	nextButton.TextColor3=style and style.TextColor3 or Color3.new(0,0,0)
+	nextButton.Font=style and style.Font or Enum.Font.Arcade;nextButton.TextSize=18
+	if style then
+		for _,effect in style:GetChildren() do
+			if effect:IsA("UIGradient") or effect:IsA("UICorner") or effect:IsA("UIStroke") then effect:Clone().Parent=nextButton end
+		end
+	end
 	nextButton:SetAttribute("RR_TutorialButton",true)
-	Instance.new("UICorner",nextButton).CornerRadius=UDim.new(0,10)
 	nextButton.Parent=gui
 	local changed
 	local function update()
@@ -34,7 +41,7 @@ local function added(player)
 			return
 		end
 		if label then label.Text=messages[stage] end
-		nextButton.Text=if stage==5 then "Завершить обучение" else "Следующий совет  →"
+		nextButton.Text=if stage==5 then "Завершить обучение [N]" else "Следующая подсказка [N]"
 	end
 	changed=player:GetAttributeChangedSignal("RR_TutorialStage"):Connect(update)
 	gui.Destroying:Once(function() if changed then changed:Disconnect() end end)

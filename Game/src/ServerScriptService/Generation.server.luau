@@ -98,7 +98,12 @@ local function randomChunk()
 		elseif roll<=40 then "Road2" elseif roll<=50 then "Reals2" else "Clasic"
 end
 generate("Start")
-local train=terrainTemplates.Train:Clone();train.Parent=world;Train.Register(train)
+local train=workspace:FindFirstChild("Train") or world:FindFirstChild("Train")
+if not train then
+	train=terrainTemplates:WaitForChild("Train"):Clone()
+end
+train.Parent=world
+Train.Register(train)
 for _=1,4 do generate(randomChunk());task.wait() end
 workspace:SetAttribute("RR_WorldReady",true)
 local busy,finished=false,false

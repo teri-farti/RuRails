@@ -13,9 +13,10 @@ local function clearGui(player)
 end
 local function show(q,player)
 	clearGui(player)
-	local template=q.model:FindFirstChild(if player==q.owner then "TpGUi" else "exGUi")
+	local name=if player==q.owner then "TpGUi" else "exGUi"
+	local template=game.StarterGui:FindFirstChild(name) or q.model:FindFirstChild(name)
 	if not template then return end
-	local gui=template:Clone();gui.ResetOnSpawn=false
+	local gui=template:Clone();gui.ResetOnSpawn=false;gui.Enabled=true
 	local count=gui:FindFirstChild("T");if count then count.Text=tostring(q.capacity) end
 	gui.Parent=player:WaitForChild("PlayerGui")
 end

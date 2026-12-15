@@ -35,7 +35,14 @@
     "StarterPlayer": {
       "$className": "StarterPlayer",
       "$path": "src/StarterPlayer",
-      "$ignoreUnknownInstances": true
+      "$ignoreUnknownInstances": true,
+      "StarterPlayerScripts": {
+        "$ignoreUnknownInstances": true,
+        "RuRailsLobby": {
+          "$path": "client/LobbyUI.client.luau"
+        },
+        "$path": "src/StarterPlayer/StarterPlayerScripts.rbxm"
+      }
     },
     "Workspace": {
       "$className": "Workspace",

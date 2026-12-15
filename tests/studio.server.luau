@@ -103,7 +103,7 @@ test("Failed building placement leaves no building on the railway",function()
 	assert(Placement.try(building,region,terrain),"A valid roadside position must be accepted")
 	building:Destroy();terrain:Destroy()
 end)
-test("Train controls animate local joints while the chassis moves",function()
+test("Train doors animate local joints while the chassis moves",function()
 	local train=Instance.new("Model");train.Parent=fixtures
 	local root=part(train,"Main Conveyor",Vector3.new(40,105,0))
 	local body=part(train,"TrainEnginecar",root.Position,Vector3.new(10,2,6))
@@ -111,10 +111,10 @@ test("Train controls animate local joints while the chassis moves",function()
 	local group=Instance.new("Model");group.Parent=body
 	local moving=part(group,"hitbox",root.Position+Vector3.new(0,2,0))
 	local one=part(group,"one",moving.Position)
-	local two=part(group,"two",moving.Position);two.CFrame*=CFrame.Angles(0,0,math.rad(60))
-	local click=Instance.new("ClickDetector");click.Parent=moving
-	local source=Instance.new("Script");source.Parent=moving
-	Train.BindControl(source,"Toggle")
+	local two=part(group,"two",moving.Position);two.CFrame*=CFrame.Angles(0,math.rad(60),0)
+	local click=Instance.new("ProximityPrompt");click.Parent=moving
+	local source=Instance.new("Script");source.Parent=click
+	Train.BindControl(source,"Door")
 	local motor=moving:FindFirstChild("RR_ControlMotor")
 	assert(motor and motor.Part0==body and motor.Part1==moving)
 	local expected=body.CFrame:ToObjectSpace(two.CFrame)
@@ -125,7 +125,7 @@ test("Train controls animate local joints while the chassis moves",function()
 	local relative=motor.C0
 	train:PivotTo(train:GetPivot()+Vector3.new(100,0,0));task.wait(0.1)
 	assert(motor.C0==relative and not moving.Anchored)
-	assert(math.abs(select(3,motor.C0:ToOrientation()))>0.5,"Lever should actually rotate")
+	assert(math.abs(select(2,motor.C0:ToOrientation()))>0.5,"Door should rotate around its vertical hinge")
 	train:Destroy()
 end)
 workspace:SetAttribute("RR_TestsPassed",passed)

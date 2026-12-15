@@ -5,7 +5,10 @@
     "ReplicatedFirst": {
       "$className": "ReplicatedFirst",
       "$path": "src/ReplicatedFirst",
-      "$ignoreUnknownInstances": true
+      "$ignoreUnknownInstances": true,
+      "RuRailsLoading": {
+        "$path": "../shared/Loading.client.luau"
+      }
     },
     "ReplicatedStorage": {
       "$className": "ReplicatedStorage",

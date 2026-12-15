@@ -8,6 +8,7 @@ local Train = {}
 local states = setmetatable({}, { __mode = "k" })
 local controls = setmetatable({}, { __mode = "k" })
 local initialized = false
+local MAX_SPEED = 70
 local function findTrain(instance)
 	while instance and instance ~= workspace do
 		if instance:FindFirstChild("TrainEnginecar") and instance:FindFirstChild("Main Conveyor") then return instance end
@@ -147,7 +148,15 @@ function Train.BindControl(source, kind, role)
 		if marker then marker.CanCollide = false; marker.Transparency = 1; weld(state.body, marker) end
 	end
 	if kind=="Lever" or kind=="Toggle" then
-		table.insert(state.drivingControls,{kind=kind,motor=motor,base=closed,angle=0})
+		-- The legacy adapter kinds are reversed relative to the model names:
+		-- lever.pullS slides along its markers; ruchka.Ss turns about its axle.
+		local sliding = container.Parent.Name == "lever"
+		local pivot = state.body.CFrame:ToObjectSpace(one.CFrame)
+		table.insert(state.drivingControls,{
+			motor=motor,base=closed,sliding=sliding,position=0,
+			travel=state.body.CFrame:VectorToObjectSpace(two.Position-one.Position),
+			pivot=pivot,offset=pivot:ToObjectSpace(closed),
+		})
 		controls[moving]=true
 		return
 	end
@@ -183,10 +192,13 @@ function Train.BindGauge(source, valueName)
 	local state = stateFor(source)
 	local part = source.Parent
 	if not state or not part:IsA("BasePart") or controls[part] then return end
-	local motor = motorFor(state.train,state.body,part)
+	local motor = motorFor(state.train,state.body,part,part.Parent)
 	if not motor then return end
 	controls[part] = true
-	table.insert(state.gauges,{motor=motor, base=motor.C0, name=valueName})
+	-- Solo is the axle; the other needle parts must travel with it.
+	-- Match the intake's full tank, rather than treating starting fuel as full.
+	local capacity = 10000
+	table.insert(state.gauges,{motor=motor, base=motor.C0, name=valueName,angle=0,capacity=math.max(1,capacity)})
 end
 function Train.BindFuel(sensor)
 	local state = stateFor(sensor)
@@ -224,7 +236,7 @@ function Train.Init()
 			if not train:IsDescendantOf(workspace) then states[train] = nil; continue end
 			local fuel = state.body:FindFirstChild("Top")
 			local throttle = if state.seat and state.seat.Occupant and fuel and fuel.Value > 0 then state.seat.ThrottleFloat else 0
-			if throttle > 0 then state.speed = math.min(70,state.speed+30*dt)
+			if throttle > 0 then state.speed = math.min(MAX_SPEED,state.speed+30*dt)
 			else state.speed = math.max(0,state.speed-(throttle < 0 and 50 or 10)*dt) end
 			local root = state.root
 			local velocity = -root.CFrame.RightVector * state.speed
@@ -240,16 +252,15 @@ function Train.Init()
 			state.train:SetAttribute("RR_Throttle",throttle)
 			for _,control in state.drivingControls do
 				if control.motor.Parent then
-					local goal
-					if control.kind=="Toggle" then
-						if state.seat and state.seat.Occupant and state.speed>0.5 then
-							control.angle=(control.angle+dt*(0.6+state.speed*0.04))%(2*math.pi)
-						end
-						goal=control.base*CFrame.Angles(0,0,control.angle)
+					local target = if control.sliding then gear/3 else math.clamp(state.speed/MAX_SPEED,0,1)
+					control.position += (target-control.position)*(1-math.exp(-10*dt))
+					if control.sliding then
+						control.motor.C0=control.base+control.travel*control.position
 					else
-						goal=CFrame.new(control.base.Position)*CFrame.Angles(0,math.rad(gear*18),0)*control.base.Rotation
+						-- Interpolate the angle, not CFrames: a 340 degree sweep must
+						-- not take the shortest path backwards across zero.
+						control.motor.C0=control.pivot*CFrame.Angles(0,math.rad(-340)*control.position,0)*control.offset
 					end
-					control.motor.C0=control.motor.C0:Lerp(goal,1-math.exp(-10*dt))
 				end
 			end
 			if fuel then fuel.Value = math.max(0,fuel.Value-state.speed*dt/2) end
@@ -259,9 +270,11 @@ function Train.Init()
 			if metr then metr.Value = math.floor(state.distance) end
 			for _, gauge in state.gauges do
 				if gauge.motor.Parent then
-					local ratio = if gauge.name == "Speed" then state.speed/120 else (fuel and fuel.Value or 0)/10000
-					local goal = gauge.base * CFrame.Angles(math.rad(-60+240*math.clamp(ratio,0,1)),0,0)
-					gauge.motor.C0 = gauge.motor.C0:Lerp(goal,1-math.exp(-8*dt))
+					local ratio = math.clamp(if gauge.name == "Speed" then state.speed/MAX_SPEED else (fuel and fuel.Value or 0)/gauge.capacity,0,1)
+					-- Both authored poses are minimum; fuel sweeps 80 degrees when full.
+					local target = if gauge.name == "Speed" then math.rad(-300)*ratio else math.rad(-80)*ratio
+					gauge.angle += (target-gauge.angle)*(1-math.exp(-8*dt))
+					gauge.motor.C0 = gauge.base*CFrame.Angles(gauge.angle,0,0)
 				end
 			end
 		end

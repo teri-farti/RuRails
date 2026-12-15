@@ -3,10 +3,8 @@
 ![Luau](https://img.shields.io/badge/Luau-00A2FF?logo=roblox&logoColor=white)
 ![Roblox Studio](https://img.shields.io/badge/Roblox%20Studio-000000?logo=robloxstudio&logoColor=white)
 ![Rojo](https://img.shields.io/badge/Rojo-7.7.0-E13835)
-![Status](https://img.shields.io/badge/Status-Alpha-orange)
-![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red)
 
-**RuRails / Рельсы [Alpha]** is a multiplayer Roblox train adventure built with **Luau**, developed by **teri-farti — tf_game**. A dedicated lobby brings players together before their journey through a generated railway world.
+**RuRails** is a multiplayer Roblox train adventure built with **Luau**, developed by **teri-farti — tf_game**. A dedicated lobby brings players together before their journey through a generated railway world.
 
 The repository contains the code exported from both Roblox Studio places on **15 December 2026**, with a separate Rojo project for each place. The gameplay implementation now uses shared services and CollectionService tags for item physics, enemy lifecycle, lighting, train controls and input.
 
@@ -28,90 +26,41 @@ These features describe the exported implementation; they are not a claim that e
 
 ```text
 RuRails/
-├── Lobby/                      # Рельсы [Alpha] — 128 scripts
-│   ├── default.project.json    # Rojo, port 34875
-│   ├── src/                    # Services, native Luau files and Roblox models
-│   ├── shared/                 # Canonical model script sources and adapters
-│   ├── embedded/               # Model-to-source manifest
-│   │   └── manifest.json       # Exact model/class/index source mapping
-│   └── export-manifest.json
-├── Game/                       # RuRails Game — 517 scripts
-│   ├── default.project.json    # Rojo, port 34874
-│   ├── src/
-│   ├── shared/                 # Canonical model script sources and adapters
-│   ├── embedded/
-│   └── export-manifest.json
+├── Lobby/
+│   ├── default.project.json    # Script-only Rojo sync, port 34875
+│   ├── build.project.json      # Full model build profile
+│   ├── client/                 # Queue button input and hover effects
+│   ├── src/                    # Service scripts, queue system and exported models
+│   ├── shared/                 # Shared queue adapter
+│   ├── embedded/manifest.json  # Model/class/index source mapping
+│   └── export-manifest.json    # Original export inventory
+├── Game/
+│   ├── default.project.json    # Script-only Rojo sync, port 34874
+│   ├── studio.project.json     # Alternative Studio synchronization profile
+│   ├── build.project.json      # Full model build profile
+│   ├── src/                    # Gameplay systems, client modules and exported models
+│   ├── shared/                 # Canonical legacy sources and model adapters
+│   ├── embedded/manifest.json  # Model/class/index source mapping
+│   └── export-manifest.json    # Original export inventory
+├── shared/
+│   └── Loading.client.luau     # Game loading controller using the original GUI
+├── tests/                      # Placement checks and Studio smoke tests
 ├── tools/
-│   ├── Serve.ps1               # Rojo + embedded source watcher
-│   ├── Sync-Embedded.ps1       # Apply embedded Luau edits before a build
-│   └── EmbeddedSources.cs      # Preserve model chunks while replacing Source
+│   ├── Serve.ps1               # Rojo server and embedded source watcher
+│   ├── Sync-Embedded.ps1       # Apply canonical sources to exported models
+│   └── EmbeddedSources.cs     # Replace Source while preserving model chunks
 ├── aftman.toml
 └── LICENSE
 ```
 
-| Place | Script | LocalScript | ModuleScript | Total |
-| --- | ---: | ---: | ---: | ---: |
-| Lobby | 111 | 10 | 7 | 128 |
-| Game | 454 | 45 | 18 | 517 |
-| **Total** | **565** | **55** | **25** | **645** |
+| Place | Rojo port | Default synchronization |
+| --- | ---: | --- |
+| Lobby | 34875 | Scripts and client queue controller |
+| Game | 34874 | Gameplay scripts, modules and loading controller |
 
-Models are retained because scripts reference their parents, UI controls, tools and world objects. Models can also contain several children with exactly the same name. The `.rbxm` files preserve that hierarchy; `embedded/*.luau` makes every embedded script available as text.
+Default profiles synchronize code only. World geometry, tools and UI instances remain in Studio. The lobby's editable menu templates are `StarterGui.TpGUi` and `StarterGui.exGUi`; the game loading artwork remains in `ReplicatedStorage.GUI.Loading`.
 
----
-
-## Getting Started
-
-### Requirements
-
-- Roblox Studio and its Rojo plugin (the export session used plugin 7.7.1).
-- Rojo CLI **7.7.0**, pinned in `aftman.toml`; install using [Rojo's setup guide](https://rojo.space/docs/v7/getting-started/installation/).
-- **PowerShell 7** (`pwsh`) on Windows; the helper compiles its bundled C# source with `Add-Type`.
-
-### Live Synchronization
-
-Open the corresponding existing place in Studio. In a terminal at the repository root, run:
-
-```powershell
-# Lobby: localhost:34875
-pwsh -NoProfile -File ./tools/Serve.ps1 -Place Lobby
-```
-
-For the main game, use a second terminal:
-
-```powershell
-# Main game: localhost:34874
-pwsh -NoProfile -File ./tools/Serve.ps1 -Place Game
-```
-
-In each Studio window, open the Rojo plugin, enter its port and click **Connect**. Stop the helper with **Ctrl+C**. Ports are separate from Rock-2's existing server.
-
-Edit `src/**/*.luau` directly. For scripts inside a model, edit the corresponding `shared/Adapters/*.luau` or `shared/Legacy/*.luau`: the helper updates that model's Source properties, then Rojo sends the model change to Studio. `embedded/manifest.json` identifies the owning model and distinguishes scripts with identical names. Preserve these generated mappings and file names.
-
-Run the helper for embedded edits; running `rojo serve` alone only watches the already-generated model files. Sync direction is **files → Studio**. Changes made only in Studio must be exported separately before replacing these models or rebuilding the mappings.
-
-Top-level project services use `$ignoreUnknownInstances` to preserve unmapped Studio objects. Model branches are synchronized as complete snapshots, so save Studio-only changes to those branches before reconnecting.
-
-### Build
-
-```powershell
-pwsh -NoProfile -File ./tools/Sync-Embedded.ps1 -Place Lobby
-rojo build Lobby/default.project.json -o Lobby.rbxl
-
-pwsh -NoProfile -File ./tools/Sync-Embedded.ps1 -Place Game
-rojo build Game/default.project.json -o Game.rbxl
-```
-
-These builds contain the mapped code and models. Existing place settings, lighting, sound and cloud resources remain configured in Studio. The original full `.rbxl` backups from this export are kept locally in `.local/` and are excluded from Git.
-
-### Roblox Services
-
-The imported code retains its original teleport destinations, product identifiers and DataStore names (`PlayerGold`, `PlayerWin`, `PlayerTool`, `PlayerArm`). The lobby's game destination is place `73752416352560`. Configure the relevant resources for your own experience before deploying a fork. Cross-place teleports and cloud persistence require validation in the appropriate Roblox environment.
-
----
-
-## Validation
-
-Rojo builds and Luau compilation pass. The placement suite checks rail clearance and rotated footprints, including 6,000 symmetry, translation and separation assertions. Engine regression tests are supplied in `tests/studio.project.json`; full gameplay validation is still pending.
+Exported `.rbxm` files preserve model hierarchies, including duplicate child names. Embedded manifests map each script instance to its canonical Luau source in `shared/` or `embedded/`. Export inventories describe the original import (128 lobby scripts and 517 game scripts), rather than the current refactored script count.
 
 ---
 
