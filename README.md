@@ -113,24 +113,42 @@ The imported code retains its original teleport destinations, product identifier
 
 Rojo builds and Luau compilation pass. The placement suite checks rail clearance and rotated footprints, including 6,000 symmetry, translation and separation assertions. Engine regression tests are supplied in `tests/studio.project.json`; full gameplay validation is still pending.
 
-## Project Status
+---
 
-Alpha. This repository establishes version control and synchronization for the existing Studio implementation. See each place's `export-manifest.json` for its export counts.
+## Support my projects
 
-## License
+If you want to support the development, here are my crypto addresses:
 
-**All rights reserved.** Original RuRails code and assets are proprietary; see [LICENSE](LICENSE). Third-party resources retain their original rights and licenses. No open-source license is granted by this repository.
+![EVM](https://img.shields.io/badge/EVM%20(ETH%20%7C%20USDT%20%7C%20BNB%20%7C%20MATIC)-627EEA?style=flat&logo=ethereum&logoColor=white)  
+`0x7a6D3A943fb0b83aeF9adfA01899a175daecbBBF`
+
+![Solana](https://img.shields.io/badge/Solana%20(SOL)-9945FF?style=flat&logo=solana&logoColor=white)  
+`3CAUvQYbE4kKQvaVErHvxBMPCxvvRYsYt4FpvdUZsYTq`
+
+![TON](https://img.shields.io/badge/TON-0098EA?style=flat&logo=ton&logoColor=white)  
+`UQDogqc3a9oA5nD5PUSBtkTqkOVMgHwLx5zGIYFQosZ68SBQ`
+
+![TRON](https://img.shields.io/badge/TRON%20(TRC20)-EF0027?style=flat&logo=tron&logoColor=white)  
+`TM8YHpAs9HUFF6MAPvukdUxqax233nRBQZ`
+
+![Stellar](https://img.shields.io/badge/Stellar%20(XLM)-000000?style=flat&logo=stellar&logoColor=white)  
+`GAQJG6576Q6OR3HPB6JDFN4K7VF4QH5YBLM6MXKZEEWKLNO6LJ72BQAZ`
+
+![Bitcoin](https://img.shields.io/badge/Bitcoin%20(BTC)-F7931A?style=flat&logo=bitcoin&logoColor=white)  
+`bc1qvu9vu6s9snfs5n7cytf2hqhkasg9qamwcyumpq`
+
+---
 
 ## Developer
 
 **teri-farti — tf_game**
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/teri-farti)
-[![Website](https://img.shields.io/badge/Website-000000)](https://teri-farti.github.io/tf_game_page/)
+[![Website](https://img.shields.io/badge/Website-000000?style=flat&logo=googlechrome&logoColor=white)](https://teri-farti.github.io/tf_game_page/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/teri-farti)
+[![Roblox](https://img.shields.io/badge/Roblox%20Game-00A2FF?style=flat&logo=roblox&logoColor=white)](https://www.roblox.com/games/12052844939/Rock-2)
 
-Built with Roblox Studio · Luau · Rojo · Git.
+---
 
+[![Play Rock-2 on Roblox](assets/banner-1.png)](https://www.roblox.com/games/12052844939/Rock-2)
 
-## Studio synchronization profile
-
-The default Lobby and Game Rojo projects synchronize scripts only. Geometry, models and UI instances remain in Studio. The original model build profiles are retained as Game/build.project.json and Lobby/build.project.json. After the first script connection, run "require(game.ReplicatedStorage.RuRails.StudioMigration).Apply()" from Studio's Command Bar to replace matching legacy script sources in existing models. Review Studio's output before saving. Engine validation remains pending.
+**Play Rock-2 on Roblox:** https://www.roblox.com/games/12052844939/Rock-2
