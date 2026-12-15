@@ -6,7 +6,7 @@
           "ClassId": 1,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0001-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-3337bcf89e2c.luau",
           "Name": "Touched"
         }
       ],
@@ -18,7 +18,7 @@
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0002-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-3337bcf89e2c.luau",
           "Name": "Touched"
         }
       ],
@@ -30,7 +30,7 @@
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0003-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-3337bcf89e2c.luau",
           "Name": "Touched"
         }
       ],
@@ -42,7 +42,7 @@
           "ClassId": 1,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0004-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-3337bcf89e2c.luau",
           "Name": "Touched"
         }
       ],
@@ -54,7 +54,7 @@
           "ClassId": 1,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0005-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-3337bcf89e2c.luau",
           "Name": "Touched"
         }
       ],
@@ -66,7 +66,7 @@
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0006-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-3337bcf89e2c.luau",
           "Name": "Touched"
         }
       ],
@@ -78,7 +78,7 @@
           "ClassId": 2,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0007-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-7ebba18b16ae.luau",
           "Name": "Touched"
         }
       ],
@@ -90,7 +90,7 @@
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0008-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-3337bcf89e2c.luau",
           "Name": "Touched"
         }
       ],
@@ -102,21 +102,21 @@
           "ClassId": 8,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0009-StopScript.server.luau",
+          "File": "../shared/Legacy/StopScript-1e010a22c4f2.luau",
           "Name": "StopScript"
         },
         {
           "ClassId": 8,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0010-PlayScript.server.luau",
+          "File": "../shared/Legacy/PlayScript-e584f0515171.luau",
           "Name": "PlayScript"
         },
         {
           "ClassId": 8,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0011-qPerfectionWeld.server.luau",
+          "File": "../shared/Legacy/qPerfectionWeld-42400410d149.luau",
           "Name": "qPerfectionWeld"
         }
       ],
@@ -128,98 +128,98 @@
           "ClassId": 8,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0012-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-62775a5ec400.luau",
           "Name": "Touched"
         },
         {
           "ClassId": 8,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0013-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-61334df27302.luau",
           "Name": "Touched"
         },
         {
           "ClassId": 8,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0014-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-62775a5ec400.luau",
           "Name": "Touched"
         },
         {
           "ClassId": 8,
           "ClassName": "Script",
           "Index": 3,
-          "File": "0015-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-62775a5ec400.luau",
           "Name": "Touched"
         },
         {
           "ClassId": 8,
           "ClassName": "Script",
           "Index": 4,
-          "File": "0016-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-62775a5ec400.luau",
           "Name": "Touched"
         },
         {
           "ClassId": 8,
           "ClassName": "Script",
           "Index": 5,
-          "File": "0017-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-62775a5ec400.luau",
           "Name": "Touched"
         },
         {
           "ClassId": 8,
           "ClassName": "Script",
           "Index": 6,
-          "File": "0018-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-62775a5ec400.luau",
           "Name": "Touched"
         },
         {
           "ClassId": 8,
           "ClassName": "Script",
           "Index": 7,
-          "File": "0019-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-62775a5ec400.luau",
           "Name": "Touched"
         },
         {
           "ClassId": 8,
           "ClassName": "Script",
           "Index": 8,
-          "File": "0020-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-62775a5ec400.luau",
           "Name": "Touched"
         },
         {
           "ClassId": 8,
           "ClassName": "Script",
           "Index": 9,
-          "File": "0021-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-62775a5ec400.luau",
           "Name": "Touched"
         },
         {
           "ClassId": 8,
           "ClassName": "Script",
           "Index": 10,
-          "File": "0022-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-62775a5ec400.luau",
           "Name": "Touched"
         },
         {
           "ClassId": 8,
           "ClassName": "Script",
           "Index": 11,
-          "File": "0023-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-62775a5ec400.luau",
           "Name": "Touched"
         },
         {
           "ClassId": 8,
           "ClassName": "Script",
           "Index": 12,
-          "File": "0024-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-62775a5ec400.luau",
           "Name": "Touched"
         },
         {
           "ClassId": 8,
           "ClassName": "Script",
           "Index": 13,
-          "File": "0025-Script.server.luau",
+          "File": "../shared/Legacy/Script-e3e1d08c61ea.luau",
           "Name": "Script"
         }
       ],
@@ -231,7 +231,7 @@
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0026-Spin.server.luau",
+          "File": "../shared/Legacy/Spin-34c14da33114.luau",
           "Name": "Spin"
         }
       ],
@@ -243,7 +243,7 @@
           "ClassId": 20,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0027-SeeSawScript.server.luau",
+          "File": "../shared/Legacy/SeeSawScript-dab54e360627.luau",
           "Name": "SeeSawScript"
         }
       ],
@@ -255,63 +255,63 @@
           "ClassId": 6,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0028-Script.server.luau",
+          "File": "../shared/Legacy/Script-57a0b366caad.luau",
           "Name": "Script"
         },
         {
           "ClassId": 6,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0029-Script.server.luau",
+          "File": "../shared/Legacy/Script-57a0b366caad.luau",
           "Name": "Script"
         },
         {
           "ClassId": 6,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0030-Script.server.luau",
+          "File": "../shared/Legacy/Script-57a0b366caad.luau",
           "Name": "Script"
         },
         {
           "ClassId": 6,
           "ClassName": "Script",
           "Index": 3,
-          "File": "0031-Script.server.luau",
+          "File": "../shared/Legacy/Script-57a0b366caad.luau",
           "Name": "Script"
         },
         {
           "ClassId": 6,
           "ClassName": "Script",
           "Index": 4,
-          "File": "0032-Script.server.luau",
+          "File": "../shared/Legacy/Script-57a0b366caad.luau",
           "Name": "Script"
         },
         {
           "ClassId": 6,
           "ClassName": "Script",
           "Index": 5,
-          "File": "0033-Script.server.luau",
+          "File": "../shared/Legacy/Script-57a0b366caad.luau",
           "Name": "Script"
         },
         {
           "ClassId": 6,
           "ClassName": "Script",
           "Index": 6,
-          "File": "0034-Script.server.luau",
+          "File": "../shared/Legacy/Script-57a0b366caad.luau",
           "Name": "Script"
         },
         {
           "ClassId": 6,
           "ClassName": "Script",
           "Index": 7,
-          "File": "0035-Script.server.luau",
+          "File": "../shared/Legacy/Script-57a0b366caad.luau",
           "Name": "Script"
         },
         {
           "ClassId": 6,
           "ClassName": "Script",
           "Index": 8,
-          "File": "0036-Script.server.luau",
+          "File": "../shared/Adapters/Recycler.luau",
           "Name": "Script"
         }
       ],
@@ -323,14 +323,14 @@
           "ClassId": 11,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0037-PlayerDamageScript.server.luau",
+          "File": "../shared/Legacy/PlayerDamageScript-71e43a72cb3a.luau",
           "Name": "PlayerDamageScript"
         },
         {
           "ClassId": 11,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0038-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-4c961de34277.luau",
           "Name": "Touched"
         }
       ],
@@ -342,14 +342,14 @@
           "ClassId": 8,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0039-PlayerDamageScript.server.luau",
+          "File": "../shared/Legacy/PlayerDamageScript-71e43a72cb3a.luau",
           "Name": "PlayerDamageScript"
         },
         {
           "ClassId": 8,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0040-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-4c961de34277.luau",
           "Name": "Touched"
         }
       ],
@@ -361,168 +361,168 @@
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0041-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0042-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0043-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 3,
-          "File": "0044-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 4,
-          "File": "0045-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 5,
-          "File": "0046-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 6,
-          "File": "0047-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 7,
-          "File": "0048-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 8,
-          "File": "0049-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 9,
-          "File": "0050-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 10,
-          "File": "0051-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 11,
-          "File": "0052-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 12,
-          "File": "0053-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 13,
-          "File": "0054-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 14,
-          "File": "0055-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 15,
-          "File": "0056-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 16,
-          "File": "0057-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 17,
-          "File": "0058-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 18,
-          "File": "0059-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 19,
-          "File": "0060-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 20,
-          "File": "0061-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 21,
-          "File": "0062-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 22,
-          "File": "0063-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 23,
-          "File": "0064-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         }
       ],
@@ -534,238 +534,238 @@
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0065-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-8d38266e31d8.luau",
           "Name": "Touched"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0066-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-d09b7eddbf5f.luau",
           "Name": "Touched"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0067-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-d09b7eddbf5f.luau",
           "Name": "Touched"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 3,
-          "File": "0068-Script.server.luau",
+          "File": "../shared/Legacy/Script-d9d6e5dab5b6.luau",
           "Name": "Script"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 4,
-          "File": "0069-Script.server.luau",
+          "File": "../shared/Legacy/Script-bffcb831d5c2.luau",
           "Name": "Script"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 5,
-          "File": "0070-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-39b795b57cb3.luau",
           "Name": "Touched"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 6,
-          "File": "0071-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-39b795b57cb3.luau",
           "Name": "Touched"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 7,
-          "File": "0072-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-39b795b57cb3.luau",
           "Name": "Touched"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 8,
-          "File": "0073-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-39b795b57cb3.luau",
           "Name": "Touched"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 9,
-          "File": "0074-Script.server.luau",
+          "File": "../shared/Legacy/Script-783d5f2a4ef3.luau",
           "Name": "Script"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 10,
-          "File": "0075-Script.server.luau",
+          "File": "../shared/Legacy/Script-783d5f2a4ef3.luau",
           "Name": "Script"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 11,
-          "File": "0076-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-c434b09746b9.luau",
           "Name": "Touched"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 12,
-          "File": "0077-Script.server.luau",
+          "File": "../shared/Legacy/Script-783d5f2a4ef3.luau",
           "Name": "Script"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 13,
-          "File": "0078-Script.server.luau",
+          "File": "../shared/Legacy/Script-783d5f2a4ef3.luau",
           "Name": "Script"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 14,
-          "File": "0079-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-c7fdd76622b3.luau",
           "Name": "Touched"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 15,
-          "File": "0080-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-f0c1ce329f67.luau",
           "Name": "Touched"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 16,
-          "File": "0081-Script.server.luau",
+          "File": "../shared/Legacy/Script-783d5f2a4ef3.luau",
           "Name": "Script"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 17,
-          "File": "0082-Script.server.luau",
+          "File": "../shared/Legacy/Script-783d5f2a4ef3.luau",
           "Name": "Script"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 18,
-          "File": "0083-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-dc3a4415f54b.luau",
           "Name": "Touched"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 19,
-          "File": "0084-Script.server.luau",
+          "File": "../shared/Legacy/Script-783d5f2a4ef3.luau",
           "Name": "Script"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 20,
-          "File": "0085-Script.server.luau",
+          "File": "../shared/Legacy/Script-783d5f2a4ef3.luau",
           "Name": "Script"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 21,
-          "File": "0086-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-6b9483792cad.luau",
           "Name": "Touched"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 22,
-          "File": "0087-Script.server.luau",
+          "File": "../shared/Legacy/Script-783d5f2a4ef3.luau",
           "Name": "Script"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 23,
-          "File": "0088-Script.server.luau",
+          "File": "../shared/Legacy/Script-783d5f2a4ef3.luau",
           "Name": "Script"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 24,
-          "File": "0089-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-f6b1d3c4f3c7.luau",
           "Name": "Touched"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 25,
-          "File": "0090-Script.server.luau",
+          "File": "../shared/Legacy/Script-0a241d2f5ab4.luau",
           "Name": "Script"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 26,
-          "File": "0091-Script.server.luau",
+          "File": "../shared/Legacy/Script-2ee61b1d4982.luau",
           "Name": "Script"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 27,
-          "File": "0092-Script.server.luau",
+          "File": "../shared/Legacy/Script-7a0f3fc35692.luau",
           "Name": "Script"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 28,
-          "File": "0093-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 29,
-          "File": "0094-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 30,
-          "File": "0095-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 31,
-          "File": "0096-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 32,
-          "File": "0097-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 33,
-          "File": "0098-Script.server.luau",
+          "File": "../shared/Adapters/Recycler.luau",
           "Name": "Script"
         }
       ],
@@ -777,35 +777,35 @@
           "ClassId": 5,
           "ClassName": "LocalScript",
           "Index": 0,
-          "File": "0099-LocalScript.client.luau",
+          "File": "../shared/Legacy/LocalScript-e3b0c44298fc.luau",
           "Name": "LocalScript"
         },
         {
           "ClassId": 6,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0100-Script.server.luau",
+          "File": "../shared/Legacy/Script-5858a287b981.luau",
           "Name": "Script"
         },
         {
           "ClassId": 6,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0101-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-21da5e6a1787.luau",
           "Name": "Touched"
         },
         {
           "ClassId": 6,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0102-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-21da5e6a1787.luau",
           "Name": "Touched"
         },
         {
           "ClassId": 6,
           "ClassName": "Script",
           "Index": 3,
-          "File": "0103-Touched.server.luau",
+          "File": "../shared/Legacy/Touched-21da5e6a1787.luau",
           "Name": "Touched"
         }
       ],
@@ -817,511 +817,511 @@
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0104-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0105-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0106-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 3,
-          "File": "0107-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 4,
-          "File": "0108-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 5,
-          "File": "0109-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 6,
-          "File": "0110-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 7,
-          "File": "0111-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 8,
-          "File": "0112-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 9,
-          "File": "0113-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 10,
-          "File": "0114-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 11,
-          "File": "0115-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 12,
-          "File": "0116-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 13,
-          "File": "0117-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 14,
-          "File": "0118-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 15,
-          "File": "0119-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 16,
-          "File": "0120-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 17,
-          "File": "0121-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 18,
-          "File": "0122-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 19,
-          "File": "0123-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 20,
-          "File": "0124-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 21,
-          "File": "0125-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 22,
-          "File": "0126-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 23,
-          "File": "0127-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 24,
-          "File": "0128-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 25,
-          "File": "0129-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 26,
-          "File": "0130-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 27,
-          "File": "0131-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 28,
-          "File": "0132-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 29,
-          "File": "0133-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 30,
-          "File": "0134-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 31,
-          "File": "0135-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 32,
-          "File": "0136-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 33,
-          "File": "0137-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 34,
-          "File": "0138-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 35,
-          "File": "0139-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 36,
-          "File": "0140-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 37,
-          "File": "0141-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 38,
-          "File": "0142-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 39,
-          "File": "0143-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 40,
-          "File": "0144-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 41,
-          "File": "0145-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 42,
-          "File": "0146-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 43,
-          "File": "0147-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 44,
-          "File": "0148-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 45,
-          "File": "0149-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 46,
-          "File": "0150-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 47,
-          "File": "0151-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 48,
-          "File": "0152-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 49,
-          "File": "0153-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 50,
-          "File": "0154-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 51,
-          "File": "0155-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 52,
-          "File": "0156-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 53,
-          "File": "0157-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 54,
-          "File": "0158-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 55,
-          "File": "0159-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 56,
-          "File": "0160-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 57,
-          "File": "0161-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 58,
-          "File": "0162-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 59,
-          "File": "0163-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 60,
-          "File": "0164-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 61,
-          "File": "0165-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 62,
-          "File": "0166-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 63,
-          "File": "0167-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 64,
-          "File": "0168-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 65,
-          "File": "0169-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 66,
-          "File": "0170-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 67,
-          "File": "0171-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 68,
-          "File": "0172-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 69,
-          "File": "0173-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 70,
-          "File": "0174-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 71,
-          "File": "0175-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 72,
-          "File": "0176-Script.server.luau",
+          "File": "../shared/Legacy/Script-92f8aef5c349.luau",
           "Name": "Script"
         }
       ],
@@ -1333,7 +1333,7 @@
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0177-Script.server.luau",
+          "File": "../shared/Legacy/Script-92f8aef5c349.luau",
           "Name": "Script"
         }
       ],
@@ -1345,7 +1345,7 @@
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0178-Script.server.luau",
+          "File": "../shared/Legacy/Script-92f8aef5c349.luau",
           "Name": "Script"
         }
       ],
@@ -1357,504 +1357,504 @@
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0179-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0180-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0181-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 3,
-          "File": "0182-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 4,
-          "File": "0183-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 5,
-          "File": "0184-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 6,
-          "File": "0185-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 7,
-          "File": "0186-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 8,
-          "File": "0187-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 9,
-          "File": "0188-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 10,
-          "File": "0189-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 11,
-          "File": "0190-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 12,
-          "File": "0191-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 13,
-          "File": "0192-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 14,
-          "File": "0193-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 15,
-          "File": "0194-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 16,
-          "File": "0195-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 17,
-          "File": "0196-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 18,
-          "File": "0197-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 19,
-          "File": "0198-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 20,
-          "File": "0199-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 21,
-          "File": "0200-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 22,
-          "File": "0201-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 23,
-          "File": "0202-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 24,
-          "File": "0203-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 25,
-          "File": "0204-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 26,
-          "File": "0205-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 27,
-          "File": "0206-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 28,
-          "File": "0207-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 29,
-          "File": "0208-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 30,
-          "File": "0209-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 31,
-          "File": "0210-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 32,
-          "File": "0211-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 33,
-          "File": "0212-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 34,
-          "File": "0213-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 35,
-          "File": "0214-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 36,
-          "File": "0215-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 37,
-          "File": "0216-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 38,
-          "File": "0217-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 39,
-          "File": "0218-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 40,
-          "File": "0219-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 41,
-          "File": "0220-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 42,
-          "File": "0221-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 43,
-          "File": "0222-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 44,
-          "File": "0223-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 45,
-          "File": "0224-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 46,
-          "File": "0225-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 47,
-          "File": "0226-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 48,
-          "File": "0227-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 49,
-          "File": "0228-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 50,
-          "File": "0229-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 51,
-          "File": "0230-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 52,
-          "File": "0231-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 53,
-          "File": "0232-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 54,
-          "File": "0233-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 55,
-          "File": "0234-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 56,
-          "File": "0235-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 57,
-          "File": "0236-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 58,
-          "File": "0237-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 59,
-          "File": "0238-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 60,
-          "File": "0239-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 61,
-          "File": "0240-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 62,
-          "File": "0241-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 63,
-          "File": "0242-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 64,
-          "File": "0243-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 65,
-          "File": "0244-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 66,
-          "File": "0245-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 67,
-          "File": "0246-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 68,
-          "File": "0247-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 69,
-          "File": "0248-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 70,
-          "File": "0249-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 71,
-          "File": "0250-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         }
       ],
@@ -1866,504 +1866,504 @@
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0251-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0252-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0253-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 3,
-          "File": "0254-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 4,
-          "File": "0255-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 5,
-          "File": "0256-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 6,
-          "File": "0257-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 7,
-          "File": "0258-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 8,
-          "File": "0259-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 9,
-          "File": "0260-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 10,
-          "File": "0261-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 11,
-          "File": "0262-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 12,
-          "File": "0263-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 13,
-          "File": "0264-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 14,
-          "File": "0265-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 15,
-          "File": "0266-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 16,
-          "File": "0267-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 17,
-          "File": "0268-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 18,
-          "File": "0269-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 19,
-          "File": "0270-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 20,
-          "File": "0271-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 21,
-          "File": "0272-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 22,
-          "File": "0273-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 23,
-          "File": "0274-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 24,
-          "File": "0275-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 25,
-          "File": "0276-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 26,
-          "File": "0277-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 27,
-          "File": "0278-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 28,
-          "File": "0279-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 29,
-          "File": "0280-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 30,
-          "File": "0281-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 31,
-          "File": "0282-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 32,
-          "File": "0283-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 33,
-          "File": "0284-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 34,
-          "File": "0285-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 35,
-          "File": "0286-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 36,
-          "File": "0287-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 37,
-          "File": "0288-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 38,
-          "File": "0289-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 39,
-          "File": "0290-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 40,
-          "File": "0291-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 41,
-          "File": "0292-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 42,
-          "File": "0293-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 43,
-          "File": "0294-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 44,
-          "File": "0295-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 45,
-          "File": "0296-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 46,
-          "File": "0297-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 47,
-          "File": "0298-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 48,
-          "File": "0299-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 49,
-          "File": "0300-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 50,
-          "File": "0301-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 51,
-          "File": "0302-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 52,
-          "File": "0303-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 53,
-          "File": "0304-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 54,
-          "File": "0305-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 55,
-          "File": "0306-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 56,
-          "File": "0307-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 57,
-          "File": "0308-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 58,
-          "File": "0309-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 59,
-          "File": "0310-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 60,
-          "File": "0311-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 61,
-          "File": "0312-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 62,
-          "File": "0313-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 63,
-          "File": "0314-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 64,
-          "File": "0315-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 65,
-          "File": "0316-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 66,
-          "File": "0317-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 67,
-          "File": "0318-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 68,
-          "File": "0319-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 69,
-          "File": "0320-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 70,
-          "File": "0321-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 71,
-          "File": "0322-Script.server.luau",
+          "File": "../shared/Adapters/StreetLight.luau",
           "Name": "Script"
         }
       ],
@@ -2375,14 +2375,14 @@
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0323-Script.server.luau",
+          "File": "../shared/Legacy/Script-fa67b36b7b9e.luau",
           "Name": "Script"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0324-Script.server.luau",
+          "File": "../shared/Adapters/Recycler.luau",
           "Name": "Script"
         }
       ],
@@ -2394,133 +2394,133 @@
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0325-qPerfectionWeld.server.luau",
+          "File": "../shared/Adapters/Train.luau",
           "Name": "qPerfectionWeld"
         },
         {
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0326-Scripts.server.luau",
+          "File": "../shared/Adapters/Train.luau",
           "Name": "Scripts"
         },
         {
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0327-Toucheds.server.luau",
+          "File": "../shared/Legacy/Toucheds-eb7767e86bb2.luau",
           "Name": "Toucheds"
         },
         {
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 3,
-          "File": "0328-Script.server.luau",
+          "File": "../shared/Adapters/ButtonBack.luau",
           "Name": "Script"
         },
         {
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 4,
-          "File": "0329-Script.server.luau",
+          "File": "../shared/Adapters/Door.luau",
           "Name": "Script"
         },
         {
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 5,
-          "File": "0330-Script.server.luau",
+          "File": "../shared/Adapters/Door.luau",
           "Name": "Script"
         },
         {
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 6,
-          "File": "0331-Script.server.luau",
+          "File": "../shared/Legacy/Script-8603bbfa5778.luau",
           "Name": "Script"
         },
         {
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 7,
-          "File": "0332-TopScript.server.luau",
+          "File": "../shared/Adapters/Fuel.luau",
           "Name": "TopScript"
         },
         {
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 8,
-          "File": "0333-Metr.server.luau",
+          "File": "../shared/Legacy/Metr-240de7ec810f.luau",
           "Name": "Metr"
         },
         {
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 9,
-          "File": "0334-Time.server.luau",
+          "File": "../shared/Legacy/Time-c6c16fa73d94.luau",
           "Name": "Time"
         },
         {
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 10,
-          "File": "0335-Speed.server.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "Speed"
         },
         {
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 11,
-          "File": "0336-Script.server.luau",
+          "File": "../shared/Adapters/SpeedGauge.luau",
           "Name": "Script"
         },
         {
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 12,
-          "File": "0337-Top.server.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "Top"
         },
         {
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 13,
-          "File": "0338-Script.server.luau",
+          "File": "../shared/Adapters/FuelGauge.luau",
           "Name": "Script"
         },
         {
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 14,
-          "File": "0339-Script.server.luau",
+          "File": "../shared/Adapters/Door.luau",
           "Name": "Script"
         },
         {
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 15,
-          "File": "0340-Script.server.luau",
+          "File": "../shared/Adapters/ButtonHorn.luau",
           "Name": "Script"
         },
         {
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 16,
-          "File": "0341-Script.server.luau",
+          "File": "../shared/Adapters/ButtonFront.luau",
           "Name": "Script"
         },
         {
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 17,
-          "File": "0342-Script.server.luau",
+          "File": "../shared/Adapters/Lever.luau",
           "Name": "Script"
         },
         {
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 18,
-          "File": "0343-Script.server.luau",
+          "File": "../shared/Adapters/Toggle.luau",
           "Name": "Script"
         }
       ],
@@ -2532,56 +2532,56 @@
           "ClassId": 31,
           "ClassName": "ModuleScript",
           "Index": 0,
-          "File": "0344-Maid.luau",
+          "File": "../shared/Legacy/Maid-a47b215236db.luau",
           "Name": "Maid"
         },
         {
           "ClassId": 31,
           "ClassName": "ModuleScript",
           "Index": 1,
-          "File": "0345-RigTypes.luau",
+          "File": "../shared/Legacy/RigTypes-e3f24ff86c56.luau",
           "Name": "RigTypes"
         },
         {
           "ClassId": 31,
           "ClassName": "ModuleScript",
           "Index": 2,
-          "File": "0346-Ragdoll.luau",
+          "File": "../shared/Legacy/Ragdoll-17d8e22a8c48.luau",
           "Name": "Ragdoll"
         },
         {
           "ClassId": 30,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0347-Animate.server.luau",
+          "File": "../shared/Legacy/Animate-e12b65f72560.luau",
           "Name": "Animate"
         },
         {
           "ClassId": 30,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0348-Health.server.luau",
+          "File": "../shared/Adapters/Enemy.luau",
           "Name": "Health"
         },
         {
           "ClassId": 30,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0349-NPC.server.luau",
+          "File": "../shared/Adapters/Enemy.luau",
           "Name": "NPC"
         },
         {
           "ClassId": 30,
           "ClassName": "Script",
           "Index": 3,
-          "File": "0350-Follow.server.luau",
+          "File": "../shared/Adapters/Enemy.luau",
           "Name": "Follow"
         },
         {
           "ClassId": 30,
           "ClassName": "Script",
           "Index": 4,
-          "File": "0351-dead.server.luau",
+          "File": "../shared/Adapters/Enemy.luau",
           "Name": "dead"
         }
       ],
@@ -2593,35 +2593,35 @@
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0352-Attack.server.luau",
+          "File": "../shared/Adapters/Enemy.luau",
           "Name": "Attack"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0353-Animate.server.luau",
+          "File": "../shared/Legacy/Animate-e12b65f72560.luau",
           "Name": "Animate"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0354-Health.server.luau",
+          "File": "../shared/Adapters/Enemy.luau",
           "Name": "Health"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 3,
-          "File": "0355-Follow.server.luau",
+          "File": "../shared/Adapters/Enemy.luau",
           "Name": "Follow"
         },
         {
           "ClassId": 10,
           "ClassName": "Script",
           "Index": 4,
-          "File": "0356-dead.server.luau",
+          "File": "../shared/Adapters/Enemy.luau",
           "Name": "dead"
         }
       ],
@@ -2633,35 +2633,35 @@
           "ClassId": 11,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0357-Attack.server.luau",
+          "File": "../shared/Adapters/Enemy.luau",
           "Name": "Attack"
         },
         {
           "ClassId": 11,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0358-Follow.server.luau",
+          "File": "../shared/Adapters/Enemy.luau",
           "Name": "Follow"
         },
         {
           "ClassId": 11,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0359-Animate.server.luau",
+          "File": "../shared/Legacy/Animate-e12b65f72560.luau",
           "Name": "Animate"
         },
         {
           "ClassId": 11,
           "ClassName": "Script",
           "Index": 3,
-          "File": "0360-Health.server.luau",
+          "File": "../shared/Adapters/Enemy.luau",
           "Name": "Health"
         },
         {
           "ClassId": 11,
           "ClassName": "Script",
           "Index": 4,
-          "File": "0361-dead.server.luau",
+          "File": "../shared/Adapters/Enemy.luau",
           "Name": "dead"
         }
       ],
@@ -2673,35 +2673,35 @@
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0362-Animate.server.luau",
+          "File": "../shared/Legacy/Animate-e12b65f72560.luau",
           "Name": "Animate"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0363-Health.server.luau",
+          "File": "../shared/Adapters/Enemy.luau",
           "Name": "Health"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0364-Follow.server.luau",
+          "File": "../shared/Adapters/Enemy.luau",
           "Name": "Follow"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 3,
-          "File": "0365-dead.server.luau",
+          "File": "../shared/Adapters/Enemy.luau",
           "Name": "dead"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 4,
-          "File": "0366-Attack.server.luau",
+          "File": "../shared/Adapters/Enemy.luau",
           "Name": "Attack"
         }
       ],
@@ -2713,56 +2713,56 @@
           "ClassId": 30,
           "ClassName": "ModuleScript",
           "Index": 0,
-          "File": "0367-Maid.luau",
+          "File": "../shared/Legacy/Maid-a47b215236db.luau",
           "Name": "Maid"
         },
         {
           "ClassId": 30,
           "ClassName": "ModuleScript",
           "Index": 1,
-          "File": "0368-RigTypes.luau",
+          "File": "../shared/Legacy/RigTypes-e3f24ff86c56.luau",
           "Name": "RigTypes"
         },
         {
           "ClassId": 30,
           "ClassName": "ModuleScript",
           "Index": 2,
-          "File": "0369-Ragdoll.luau",
+          "File": "../shared/Legacy/Ragdoll-17d8e22a8c48.luau",
           "Name": "Ragdoll"
         },
         {
           "ClassId": 27,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0370-Animate.server.luau",
+          "File": "../shared/Legacy/Animate-e12b65f72560.luau",
           "Name": "Animate"
         },
         {
           "ClassId": 27,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0371-Health.server.luau",
+          "File": "../shared/Adapters/Enemy.luau",
           "Name": "Health"
         },
         {
           "ClassId": 27,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0372-NPC.server.luau",
+          "File": "../shared/Adapters/Enemy.luau",
           "Name": "NPC"
         },
         {
           "ClassId": 27,
           "ClassName": "Script",
           "Index": 3,
-          "File": "0373-Follow.server.luau",
+          "File": "../shared/Adapters/Enemy.luau",
           "Name": "Follow"
         },
         {
           "ClassId": 27,
           "ClassName": "Script",
           "Index": 4,
-          "File": "0374-dead.server.luau",
+          "File": "../shared/Adapters/Enemy.luau",
           "Name": "dead"
         }
       ],
@@ -2774,28 +2774,28 @@
           "ClassId": 3,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0375-Script.server.luau",
+          "File": "../shared/Legacy/Script-783d5f2a4ef3.luau",
           "Name": "Script"
         },
         {
           "ClassId": 3,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0376-Script.server.luau",
+          "File": "../shared/Legacy/Script-783d5f2a4ef3.luau",
           "Name": "Script"
         },
         {
           "ClassId": 3,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0377-Script.server.luau",
+          "File": "../shared/Legacy/Script-8f5bc06f993f.luau",
           "Name": "Script"
         },
         {
           "ClassId": 3,
           "ClassName": "Script",
           "Index": 3,
-          "File": "0378-Script.server.luau",
+          "File": "../shared/Legacy/Script-26d2a2590005.luau",
           "Name": "Script"
         }
       ],
@@ -2807,28 +2807,28 @@
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0379-Script.server.luau",
+          "File": "../shared/Legacy/Script-783d5f2a4ef3.luau",
           "Name": "Script"
         },
         {
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0380-Script.server.luau",
+          "File": "../shared/Legacy/Script-783d5f2a4ef3.luau",
           "Name": "Script"
         },
         {
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0381-Script.server.luau",
+          "File": "../shared/Legacy/Script-8f5bc06f993f.luau",
           "Name": "Script"
         },
         {
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 3,
-          "File": "0382-Script.server.luau",
+          "File": "../shared/Legacy/Script-431e024d82a8.luau",
           "Name": "Script"
         }
       ],
@@ -2840,28 +2840,28 @@
           "ClassId": 3,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0383-Script.server.luau",
+          "File": "../shared/Legacy/Script-783d5f2a4ef3.luau",
           "Name": "Script"
         },
         {
           "ClassId": 3,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0384-Script.server.luau",
+          "File": "../shared/Legacy/Script-783d5f2a4ef3.luau",
           "Name": "Script"
         },
         {
           "ClassId": 3,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0385-Script.server.luau",
+          "File": "../shared/Legacy/Script-b099f0e2dd0a.luau",
           "Name": "Script"
         },
         {
           "ClassId": 3,
           "ClassName": "Script",
           "Index": 3,
-          "File": "0386-Script.server.luau",
+          "File": "../shared/Legacy/Script-b4fe22002f81.luau",
           "Name": "Script"
         }
       ],
@@ -2873,28 +2873,28 @@
           "ClassId": 3,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0387-Script.server.luau",
+          "File": "../shared/Legacy/Script-9746a12d8f38.luau",
           "Name": "Script"
         },
         {
           "ClassId": 3,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0388-Script.server.luau",
+          "File": "../shared/Legacy/Script-783d5f2a4ef3.luau",
           "Name": "Script"
         },
         {
           "ClassId": 3,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0389-Script.server.luau",
+          "File": "../shared/Legacy/Script-783d5f2a4ef3.luau",
           "Name": "Script"
         },
         {
           "ClassId": 3,
           "ClassName": "Script",
           "Index": 3,
-          "File": "0390-Script.server.luau",
+          "File": "../shared/Legacy/Script-be053eb1c61a.luau",
           "Name": "Script"
         }
       ],
@@ -2906,28 +2906,28 @@
           "ClassId": 3,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0391-Script.server.luau",
+          "File": "../shared/Legacy/Script-783d5f2a4ef3.luau",
           "Name": "Script"
         },
         {
           "ClassId": 3,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0392-Script.server.luau",
+          "File": "../shared/Legacy/Script-783d5f2a4ef3.luau",
           "Name": "Script"
         },
         {
           "ClassId": 3,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0393-Script.server.luau",
+          "File": "../shared/Legacy/Script-8f5bc06f993f.luau",
           "Name": "Script"
         },
         {
           "ClassId": 3,
           "ClassName": "Script",
           "Index": 3,
-          "File": "0394-Script.server.luau",
+          "File": "../shared/Legacy/Script-3e4ce78785bd.luau",
           "Name": "Script"
         }
       ],
@@ -2939,7 +2939,7 @@
           "ClassId": 1,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0395-Script.server.luau",
+          "File": "../shared/Legacy/Script-a818675f5fb9.luau",
           "Name": "Script"
         }
       ],
@@ -2951,14 +2951,14 @@
           "ClassId": 4,
           "ClassName": "LocalScript",
           "Index": 0,
-          "File": "0396-DropDel.client.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         },
         {
           "ClassId": 2,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0397-DropDel.server.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         }
       ],
@@ -2970,49 +2970,49 @@
           "ClassId": 8,
           "ClassName": "LocalScript",
           "Index": 0,
-          "File": "0398-HandgunScript.client.luau",
+          "File": "../shared/Legacy/HandgunScript-3be76fb098d3.luau",
           "Name": "HandgunScript"
         },
         {
           "ClassId": 8,
           "ClassName": "LocalScript",
           "Index": 1,
-          "File": "0399-DropDel.client.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0400-DropDel.server.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0401-Readme From Destiny.server.luau",
+          "File": "../shared/Legacy/Readme From Destiny-c3fed75e6a61.luau",
           "Name": "Readme From Destiny"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0402-WeldingDoNotDelete.server.luau",
+          "File": "../shared/Legacy/WeldingDoNotDelete-511b655a7068.luau",
           "Name": "WeldingDoNotDelete"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 3,
-          "File": "0403-DamageServer.server.luau",
+          "File": "../shared/Legacy/DamageServer-c1f94de44fcc.luau",
           "Name": "DamageServer"
         },
         {
           "ClassId": 7,
           "ClassName": "Script",
           "Index": 4,
-          "File": "0404-Script.server.luau",
+          "File": "../shared/Legacy/Script-17d2d282d520.luau",
           "Name": "Script"
         }
       ],
@@ -3024,28 +3024,28 @@
           "ClassId": 6,
           "ClassName": "LocalScript",
           "Index": 0,
-          "File": "0405-DropDel.client.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         },
         {
           "ClassId": 2,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0406-DropDel.server.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         },
         {
           "ClassId": 2,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0407-Script.server.luau",
+          "File": "../shared/Legacy/Script-9f7554f72e46.luau",
           "Name": "Script"
         },
         {
           "ClassId": 2,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0408-Script.server.luau",
+          "File": "../shared/Legacy/Script-7b6b8347f9da.luau",
           "Name": "Script"
         }
       ],
@@ -3057,28 +3057,28 @@
           "ClassId": 0,
           "ClassName": "LocalScript",
           "Index": 0,
-          "File": "0409-MouseIcon.client.luau",
+          "File": "../shared/Legacy/MouseIcon-38646dfac085.luau",
           "Name": "MouseIcon"
         },
         {
           "ClassId": 0,
           "ClassName": "LocalScript",
           "Index": 1,
-          "File": "0410-DropDel.client.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         },
         {
           "ClassId": 1,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0411-SwordScript.server.luau",
+          "File": "../shared/Legacy/SwordScript-8d64a7c79354.luau",
           "Name": "SwordScript"
         },
         {
           "ClassId": 1,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0412-DropDel.server.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         }
       ],
@@ -3090,35 +3090,35 @@
           "ClassId": 3,
           "ClassName": "LocalScript",
           "Index": 0,
-          "File": "0413-Local Gui.client.luau",
+          "File": "../shared/Legacy/Local Gui-6441ee88cc78.luau",
           "Name": "Local Gui"
         },
         {
           "ClassId": 3,
           "ClassName": "LocalScript",
           "Index": 1,
-          "File": "0414-DropDel.client.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0415-PlantBomb.server.luau",
+          "File": "../shared/Legacy/PlantBomb-fbcd2c919381.luau",
           "Name": "PlantBomb"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0416-Bomb.server.luau",
+          "File": "../shared/Legacy/Bomb-d7e3bd66e540.luau",
           "Name": "Bomb"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0417-DropDel.server.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         }
       ],
@@ -3130,35 +3130,35 @@
           "ClassId": 8,
           "ClassName": "LocalScript",
           "Index": 0,
-          "File": "0418-DropDel.client.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0419-Script.server.luau",
+          "File": "../shared/Legacy/Script-5bf7db649cea.luau",
           "Name": "Script"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0420-power.server.luau",
+          "File": "../shared/Legacy/power-f9985a46d160.luau",
           "Name": "power"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0421-Script.server.luau",
+          "File": "../shared/Legacy/Script-f908be44adf8.luau",
           "Name": "Script"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 3,
-          "File": "0422-DropDel.server.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         }
       ],
@@ -3170,42 +3170,42 @@
           "ClassId": 7,
           "ClassName": "LocalScript",
           "Index": 0,
-          "File": "0423-ArmWeld _Shotgun_.client.luau",
+          "File": "../shared/Legacy/ArmWeld _Shotgun_-2d9b75f514cf.luau",
           "Name": "ArmWeld [Shotgun]"
         },
         {
           "ClassId": 7,
           "ClassName": "LocalScript",
           "Index": 1,
-          "File": "0424-Patrol _Shotgun_.client.luau",
+          "File": "../shared/Legacy/Patrol _Shotgun_-1560ed40f1fb.luau",
           "Name": "Patrol [Shotgun]"
         },
         {
           "ClassId": 7,
           "ClassName": "LocalScript",
           "Index": 2,
-          "File": "0425-SPAS.client.luau",
+          "File": "../shared/Legacy/SPAS-09751efed2af.luau",
           "Name": "SPAS"
         },
         {
           "ClassId": 6,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0426-Welding.server.luau",
+          "File": "../shared/Legacy/Welding-acaceed908f2.luau",
           "Name": "Welding"
         },
         {
           "ClassId": 6,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0427-Welding.server.luau",
+          "File": "../shared/Legacy/Welding-b527079b81a4.luau",
           "Name": "Welding"
         },
         {
           "ClassId": 6,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0428-DamageServer.server.luau",
+          "File": "../shared/Legacy/DamageServer-c1f94de44fcc.luau",
           "Name": "DamageServer"
         }
       ],
@@ -3217,49 +3217,49 @@
           "ClassId": 13,
           "ClassName": "LocalScript",
           "Index": 0,
-          "File": "0429-HandgunScript.client.luau",
+          "File": "../shared/Legacy/HandgunScript-15e0997d7220.luau",
           "Name": "HandgunScript"
         },
         {
           "ClassId": 13,
           "ClassName": "LocalScript",
           "Index": 1,
-          "File": "0430-DropDel.client.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0431-WeldingDoNotDelete.server.luau",
+          "File": "../shared/Legacy/WeldingDoNotDelete-511b655a7068.luau",
           "Name": "WeldingDoNotDelete"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0432-Script.server.luau",
+          "File": "../shared/Legacy/Script-17d2d282d520.luau",
           "Name": "Script"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0433-Readme From Destiny.server.luau",
+          "File": "../shared/Legacy/Readme From Destiny-c3fed75e6a61.luau",
           "Name": "Readme From Destiny"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 3,
-          "File": "0434-DropDel.server.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 4,
-          "File": "0435-DamageServer.server.luau",
+          "File": "../shared/Legacy/DamageServer-c1f94de44fcc.luau",
           "Name": "DamageServer"
         }
       ],
@@ -3271,21 +3271,21 @@
           "ClassId": 7,
           "ClassName": "LocalScript",
           "Index": 0,
-          "File": "0436-DropDel.client.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         },
         {
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0437-Speed Script.server.luau",
+          "File": "../shared/Legacy/Speed Script-8596676b42d2.luau",
           "Name": "Speed Script"
         },
         {
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0438-DropDel.server.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         }
       ],
@@ -3297,28 +3297,28 @@
           "ClassId": 3,
           "ClassName": "LocalScript",
           "Index": 0,
-          "File": "0439-MouseIcon.client.luau",
+          "File": "../shared/Legacy/MouseIcon-38646dfac085.luau",
           "Name": "MouseIcon"
         },
         {
           "ClassId": 3,
           "ClassName": "LocalScript",
           "Index": 1,
-          "File": "0440-DropDel.client.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         },
         {
           "ClassId": 2,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0441-DropDel.server.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         },
         {
           "ClassId": 2,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0442-SwordScript.server.luau",
+          "File": "../shared/Legacy/SwordScript-f58711033d7a.luau",
           "Name": "SwordScript"
         }
       ],
@@ -3330,14 +3330,14 @@
           "ClassId": 3,
           "ClassName": "LocalScript",
           "Index": 0,
-          "File": "0443-DropDel.client.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         },
         {
           "ClassId": 1,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0444-DropDel.server.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         }
       ],
@@ -3349,49 +3349,49 @@
           "ClassId": 7,
           "ClassName": "LocalScript",
           "Index": 0,
-          "File": "0445-M1928.client.luau",
+          "File": "../shared/Legacy/M1928-3712968aa2df.luau",
           "Name": "M1928"
         },
         {
           "ClassId": 7,
           "ClassName": "LocalScript",
           "Index": 1,
-          "File": "0446-BackupWeld.client.luau",
+          "File": "../shared/Legacy/BackupWeld-38c17a861ef6.luau",
           "Name": "BackupWeld"
         },
         {
           "ClassId": 7,
           "ClassName": "LocalScript",
           "Index": 2,
-          "File": "0447-DropDel.client.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0448-Welding.server.luau",
+          "File": "../shared/Legacy/Welding-38c17a861ef6.luau",
           "Name": "Welding"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0449-WeldArm.server.luau",
+          "File": "../shared/Legacy/WeldArm-e328b3f5b3d6.luau",
           "Name": "WeldArm"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0450-DropDel.server.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 3,
-          "File": "0451-DamageServer.server.luau",
+          "File": "../shared/Legacy/DamageServer-c1f94de44fcc.luau",
           "Name": "DamageServer"
         }
       ],
@@ -3403,42 +3403,42 @@
           "ClassId": 3,
           "ClassName": "LocalScript",
           "Index": 0,
-          "File": "0452-MouseIcon.client.luau",
+          "File": "../shared/Legacy/MouseIcon-6f16c113767f.luau",
           "Name": "MouseIcon"
         },
         {
           "ClassId": 3,
           "ClassName": "LocalScript",
           "Index": 1,
-          "File": "0453-Client.client.luau",
+          "File": "../shared/Legacy/Client-c9a7df017fc0.luau",
           "Name": "Client"
         },
         {
           "ClassId": 3,
           "ClassName": "LocalScript",
           "Index": 2,
-          "File": "0454-DropDel.client.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0455-Rocket.server.luau",
+          "File": "../shared/Legacy/Rocket-150518e8b77e.luau",
           "Name": "Rocket"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0456-Server.server.luau",
+          "File": "../shared/Legacy/Server-d23789789dd8.luau",
           "Name": "Server"
         },
         {
           "ClassId": 5,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0457-DropDel.server.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         }
       ],
@@ -3450,56 +3450,56 @@
           "ClassId": 5,
           "ClassName": "LocalScript",
           "Index": 0,
-          "File": "0458-SPAS.client.luau",
+          "File": "../shared/Legacy/SPAS-aa5f86f73e06.luau",
           "Name": "SPAS"
         },
         {
           "ClassId": 5,
           "ClassName": "LocalScript",
           "Index": 1,
-          "File": "0459-ArmWeld _Shotgun_.client.luau",
+          "File": "../shared/Legacy/ArmWeld _Shotgun_-2d9b75f514cf.luau",
           "Name": "ArmWeld [Shotgun]"
         },
         {
           "ClassId": 5,
           "ClassName": "LocalScript",
           "Index": 2,
-          "File": "0460-Patrol _Shotgun_.client.luau",
+          "File": "../shared/Legacy/Patrol _Shotgun_-1560ed40f1fb.luau",
           "Name": "Patrol [Shotgun]"
         },
         {
           "ClassId": 5,
           "ClassName": "LocalScript",
           "Index": 3,
-          "File": "0461-DropDel.client.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         },
         {
           "ClassId": 6,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0462-Welding.server.luau",
+          "File": "../shared/Legacy/Welding-acaceed908f2.luau",
           "Name": "Welding"
         },
         {
           "ClassId": 6,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0463-Welding.server.luau",
+          "File": "../shared/Legacy/Welding-b527079b81a4.luau",
           "Name": "Welding"
         },
         {
           "ClassId": 6,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0464-DropDel.server.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         },
         {
           "ClassId": 6,
           "ClassName": "Script",
           "Index": 3,
-          "File": "0465-DamageServer.server.luau",
+          "File": "../shared/Legacy/DamageServer-c1f94de44fcc.luau",
           "Name": "DamageServer"
         }
       ],
@@ -3511,21 +3511,21 @@
           "ClassId": 7,
           "ClassName": "LocalScript",
           "Index": 0,
-          "File": "0466-DropDel.client.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         },
         {
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0467-Speed Script.server.luau",
+          "File": "../shared/Legacy/Speed Script-25f855aa3233.luau",
           "Name": "Speed Script"
         },
         {
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0468-DropDel.server.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         }
       ],
@@ -3537,21 +3537,21 @@
           "ClassId": 5,
           "ClassName": "LocalScript",
           "Index": 0,
-          "File": "0469-DropDel.client.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         },
         {
           "ClassId": 2,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0470-Toucheds.server.luau",
+          "File": "../shared/Legacy/Toucheds-8972c1ab8933.luau",
           "Name": "Toucheds"
         },
         {
           "ClassId": 2,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0471-DropDel.server.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         }
       ],
@@ -3563,14 +3563,14 @@
           "ClassId": 4,
           "ClassName": "LocalScript",
           "Index": 0,
-          "File": "0472-DropDel.client.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         },
         {
           "ClassId": 2,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0473-DropDel.server.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "DropDel"
         }
       ],
@@ -3582,14 +3582,14 @@
           "ClassId": 3,
           "ClassName": "LocalScript",
           "Index": 0,
-          "File": "0474-LocalScript.client.luau",
+          "File": "../shared/Legacy/LocalScript-05440d2b4cee.luau",
           "Name": "LocalScript"
         },
         {
           "ClassId": 3,
           "ClassName": "LocalScript",
           "Index": 1,
-          "File": "0475-GetProfile.client.luau",
+          "File": "../shared/Legacy/GetProfile-fa98408be967.luau",
           "Name": "GetProfile"
         }
       ],
@@ -3601,7 +3601,7 @@
           "ClassId": 0,
           "ClassName": "LocalScript",
           "Index": 0,
-          "File": "0476-LocalScript.client.luau",
+          "File": "../shared/Legacy/LocalScript-784ff976479d.luau",
           "Name": "LocalScript"
         }
       ],
@@ -3613,49 +3613,49 @@
           "ClassId": 1,
           "ClassName": "LocalScript",
           "Index": 0,
-          "File": "0477-ToolsScropt.client.luau",
+          "File": "../shared/Adapters/Input.luau",
           "Name": "ToolsScropt"
         },
         {
           "ClassId": 1,
           "ClassName": "LocalScript",
           "Index": 1,
-          "File": "0478-ShiftToRun.client.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "ShiftToRun"
         },
         {
           "ClassId": 1,
           "ClassName": "LocalScript",
           "Index": 2,
-          "File": "0479-ScriptRunZ.client.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "ScriptRunZ"
         },
         {
           "ClassId": 1,
           "ClassName": "LocalScript",
           "Index": 3,
-          "File": "0480-LocalFootsteps.client.luau",
+          "File": "../shared/Legacy/LocalFootsteps-511468af0623.luau",
           "Name": "LocalFootsteps"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0481-Script.server.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "Script"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 1,
-          "File": "0482-ToolsServer.server.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "ToolsServer"
         },
         {
           "ClassId": 4,
           "ClassName": "Script",
           "Index": 2,
-          "File": "0483-ShiftRun.server.luau",
+          "File": "../shared/Adapters/Retired.luau",
           "Name": "ShiftRun"
         }
       ],
@@ -3667,77 +3667,77 @@
           "ClassId": 0,
           "ClassName": "LocalScript",
           "Index": 0,
-          "File": "0484-SnowHandler.client.luau",
+          "File": "../shared/Legacy/SnowHandler-25941ab805b0.luau",
           "Name": "SnowHandler"
         },
         {
           "ClassId": 0,
           "ClassName": "LocalScript",
           "Index": 1,
-          "File": "0485-WindController.client.luau",
+          "File": "../shared/Legacy/WindController-c90c98bda003.luau",
           "Name": "WindController"
         },
         {
           "ClassId": 0,
           "ClassName": "LocalScript",
           "Index": 2,
-          "File": "0486-MotionBlur.client.luau",
+          "File": "../shared/Legacy/MotionBlur-3c95b9c0455c.luau",
           "Name": "MotionBlur"
         },
         {
           "ClassId": 0,
           "ClassName": "LocalScript",
           "Index": 3,
-          "File": "0487-Dead.client.luau",
+          "File": "../shared/Legacy/Dead-5455e3d2c40e.luau",
           "Name": "Dead"
         },
         {
           "ClassId": 1,
           "ClassName": "ModuleScript",
           "Index": 0,
-          "File": "0488-WindLines.luau",
+          "File": "../shared/Legacy/WindLines-feeb44a1b6b1.luau",
           "Name": "WindLines"
         },
         {
           "ClassId": 1,
           "ClassName": "ModuleScript",
           "Index": 1,
-          "File": "0489-Settings.luau",
+          "File": "../shared/Legacy/Settings-3c6ebd1453a6.luau",
           "Name": "Settings"
         },
         {
           "ClassId": 1,
           "ClassName": "ModuleScript",
           "Index": 2,
-          "File": "0490-OctreeNode.luau",
+          "File": "../shared/Legacy/OctreeNode-c26c838da5cf.luau",
           "Name": "OctreeNode"
         },
         {
           "ClassId": 1,
           "ClassName": "ModuleScript",
           "Index": 3,
-          "File": "0491-OctreeRegionUtils.luau",
+          "File": "../shared/Legacy/OctreeRegionUtils-b40592f33730.luau",
           "Name": "OctreeRegionUtils"
         },
         {
           "ClassId": 1,
           "ClassName": "ModuleScript",
           "Index": 4,
-          "File": "0492-Octree.luau",
+          "File": "../shared/Legacy/Octree-394e3d9fbae7.luau",
           "Name": "Octree"
         },
         {
           "ClassId": 1,
           "ClassName": "ModuleScript",
           "Index": 5,
-          "File": "0493-WindShake.luau",
+          "File": "../shared/Legacy/WindShake-bd4e789706e4.luau",
           "Name": "WindShake"
         },
         {
           "ClassId": 2,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0494-READ ME.server.luau",
+          "File": "../shared/Legacy/READ ME-5c1dd7263dc2.luau",
           "Name": "READ ME"
         }
       ],
@@ -3749,14 +3749,14 @@
           "ClassId": 2,
           "ClassName": "ModuleScript",
           "Index": 0,
-          "File": "0495-MainModule.luau",
+          "File": "../shared/Legacy/MainModule-c378acf0e18a.luau",
           "Name": "MainModule"
         },
         {
           "ClassId": 0,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0496-Loader.server.luau",
+          "File": "../shared/Legacy/Loader-9c97e68bf258.luau",
           "Name": "Loader"
         }
       ],

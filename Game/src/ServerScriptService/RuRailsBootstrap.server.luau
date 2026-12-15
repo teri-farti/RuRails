@@ -1,0 +1,7 @@
+local systems=script.Parent:WaitForChild("RuRails")
+require(systems.Physics).Init()
+require(systems.Items).Init()
+require(systems.Enemies).Init()
+require(systems.Train).Init()
+require(systems.Sprint).Init()
+require(systems.StreetLights).Init()

@@ -234,7 +234,7 @@
           "ClassId": 9,
           "ClassName": "Script",
           "Index": 0,
-          "File": "0025-tp.server.luau",
+          "File": "../shared/QueueAdapter.server.luau",
           "Name": "tp"
         },
         {
@@ -465,7 +465,7 @@
           "ClassId": 9,
           "ClassName": "Script",
           "Index": 33,
-          "File": "0058-tp.server.luau",
+          "File": "../shared/QueueAdapter.server.luau",
           "Name": "tp"
         },
         {
@@ -479,7 +479,7 @@
           "ClassId": 9,
           "ClassName": "Script",
           "Index": 35,
-          "File": "0060-tp.server.luau",
+          "File": "../shared/QueueAdapter.server.luau",
           "Name": "tp"
         },
         {
@@ -493,7 +493,7 @@
           "ClassId": 9,
           "ClassName": "Script",
           "Index": 37,
-          "File": "0062-tp.server.luau",
+          "File": "../shared/QueueAdapter.server.luau",
           "Name": "tp"
         },
         {

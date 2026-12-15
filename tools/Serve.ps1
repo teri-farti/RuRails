@@ -14,7 +14,9 @@ Write-Host "RuRails $Place Rojo: localhost:$port. Press Ctrl+C to stop."
 $previous = ''
 try {
     while (!$server.HasExited) {
-        $signature = (Get-ChildItem "$repo/$Place/embedded" -Filter *.luau -File | Sort-Object Name | ForEach-Object { "$($_.Name):$($_.LastWriteTimeUtc.Ticks):$($_.Length)" }) -join '|'
+		$watchPaths = @("$repo/$Place/embedded")
+		if (Test-Path "$repo/$Place/shared") { $watchPaths += "$repo/$Place/shared" }
+		$signature = (Get-ChildItem $watchPaths -Filter *.luau -File -Recurse | Sort-Object FullName | ForEach-Object { "$($_.FullName):$($_.LastWriteTimeUtc.Ticks):$($_.Length)" }) -join '|'
         if ($signature -ne $previous) {
             & "$PSScriptRoot/Sync-Embedded.ps1" -Place $Place
             $previous = $signature

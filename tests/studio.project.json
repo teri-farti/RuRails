@@ -1,0 +1,13 @@
+{
+  "name": "RuRails Regression Tests",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": { "$className": "ReplicatedStorage", "$path": "../Game/src/ReplicatedStorage" },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "RuRails": { "$path": "../Game/src/ServerScriptService/RuRails" },
+      "RegressionTests": { "$path": "studio.server.luau" }
+    },
+    "Workspace": { "$className": "Workspace" }
+  }
+}

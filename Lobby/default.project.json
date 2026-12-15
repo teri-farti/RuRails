@@ -1,47 +1,40 @@
 {
-  "name": "RuRails Lobby",
+  "servePort": 34875,
   "tree": {
-    "$className": "DataModel",
-    "ReplicatedFirst": {
-      "$className": "ReplicatedFirst",
-      "$path": "src/ReplicatedFirst",
-      "$ignoreUnknownInstances": true
-    },
     "ReplicatedStorage": {
+      "RuRails": {
+        "$path": "src/ReplicatedStorage/RuRails"
+      },
+      "$ignoreUnknownInstances": true,
       "$className": "ReplicatedStorage",
-      "$path": "src/ReplicatedStorage",
-      "$ignoreUnknownInstances": true
+      "Configuration": {
+        "$path": "src/ReplicatedStorage/Configuration.luau"
+      }
     },
     "ServerScriptService": {
-      "$className": "ServerScriptService",
       "$path": "src/ServerScriptService",
-      "$ignoreUnknownInstances": true
+      "$ignoreUnknownInstances": true,
+      "$className": "ServerScriptService"
     },
-    "ServerStorage": {
-      "$className": "ServerStorage",
-      "$path": "src/ServerStorage",
-      "$ignoreUnknownInstances": true
-    },
-    "StarterGui": {
-      "$className": "StarterGui",
-      "$path": "src/StarterGui",
-      "$ignoreUnknownInstances": true
-    },
-    "StarterPack": {
-      "$className": "StarterPack",
-      "$path": "src/StarterPack",
-      "$ignoreUnknownInstances": true
-    },
+    "$className": "DataModel",
     "StarterPlayer": {
       "$className": "StarterPlayer",
-      "$path": "src/StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "RuRailsLobby": {
+          "$path": "../Lobby/client/LobbyUI.client.luau"
+        },
+        "$ignoreUnknownInstances": true
+      },
       "$ignoreUnknownInstances": true
     },
-    "Workspace": {
-      "$className": "Workspace",
-      "$path": "src/Workspace",
-      "$ignoreUnknownInstances": true
+    "ReplicatedFirst": {
+      "$className": "ReplicatedFirst",
+      "$ignoreUnknownInstances": true,
+      "RuRailsLoading": {
+        "$path": "../shared/Loading.client.luau"
+      }
     }
   },
-  "servePort": 34875
+  "name": "RuRails Lobby"
 }

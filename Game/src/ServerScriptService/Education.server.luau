@@ -1,145 +1,45 @@
-local text = "Find a canister, and press E"
-local boolleion = true
-function toch(hit, gui, pos)
-	local plr = game.Players:FindFirstChild(hit.Parent.Name)
-	if plr then
-		if pos == 1 then
-			pos = 2
-			text = "Find a train"
-			gui.Text.Text = "F"
-			wait(0.1)
-			gui.Text.Text = "Fi"
-			wait(0.1)
-			gui.Text.Text = "Fin"
-			wait(0.1)
-			gui.Text.Text = "Find"
-			wait(0.1)
-			gui.Text.Text = "Find a"
-			wait(0.1)
-			gui.Text.Text = "Find a t"
-			wait(0.1)
-			gui.Text.Text = "Find a tr"
-			wait(0.1)
-			gui.Text.Text = "Find a tra"
-			wait(0.1)
-			gui.Text.Text = "Find a trai"
-			wait(0.1)
-			gui.Text.Text = "Find a train"
+local Players=game:GetService("Players")
+local messages={
+	"Найди канистру. E — поднять предмет. Зажми мышь или кнопку Drag, чтобы перетаскивать мебель.",
+	"Топливо можно получить из мусора. Найди переработчик на стартовой станции, в городе или на заправке.",
+	"Перетащи стул, батарею, маленький/старый стол или граммофон во вход переработчика. Отпусти предмет внутри — из выхода появится канистра.",
+	"Забери канистру из выхода. Если поднял её через E, нажми Backspace / Del, затем перетащи к топливному входу поезда.",
+	"Поезд заправлен! Вперёд — разгон, назад — тормоз. Z закрепляет груз. Shift — бег. Нажми «Завершить обучение».",
+}
+local function added(player)
+	if player:GetAttribute("RR_TutorialComplete") then return end
+	player:SetAttribute("RR_TutorialStage",player:GetAttribute("RR_TutorialStage") or 1)
+	local gui=game.ReplicatedStorage.GUI:WaitForChild("Education"):Clone()
+	gui.ResetOnSpawn=false
+	gui.DisplayOrder=220
+	local playerGui=player:WaitForChild("PlayerGui")
+	local previous=playerGui:FindFirstChild("Education")
+	if previous then previous:Destroy() end
+	local label=gui:FindFirstChild("Text",true)
+	local nextButton=Instance.new("TextButton")
+	nextButton.Name="NextTip"; nextButton.Size=UDim2.fromOffset(260,42)
+	nextButton.ZIndex=10
+	nextButton.AnchorPoint=Vector2.new(0.5,1); nextButton.Position=UDim2.new(0.5,0,1,-24)
+	nextButton.BackgroundColor3=Color3.fromRGB(34,112,89); nextButton.TextColor3=Color3.new(1,1,1)
+	nextButton.Font=Enum.Font.GothamMedium;nextButton.TextSize=16
+	nextButton:SetAttribute("RR_TutorialButton",true)
+	Instance.new("UICorner",nextButton).CornerRadius=UDim.new(0,10)
+	nextButton.Parent=gui
+	local changed
+	local function update()
+		local stage=player:GetAttribute("RR_TutorialStage") or 1
+		if stage>=6 then
+			player:SetAttribute("RR_TutorialComplete",true);gui:Destroy()
+			if changed then changed:Disconnect() end
+			return
 		end
+		if label then label.Text=messages[stage] end
+		nextButton.Text=if stage==5 then "Завершить обучение" else "Следующий совет  →"
 	end
-	
-	workspace.Models.Terain.Start.tra.Touched:Connect(function(hit)
-		local plr2 = game.Players:FindFirstChild(hit.Parent.Name)
-		if plr2 then
-			if plr then
-				if pos == 2 then
-					if gui.Text.Text == "Find a train" then
-						pos = 3
-						text ="Refuel the train"
-						gui.Text.Text = "R"
-						wait(0.1)
-						gui.Text.Text = "Re"
-						wait(0.1)
-						gui.Text.Text = "Ref"
-						wait(0.1)
-						gui.Text.Text = "Refu"
-						wait(0.1)
-						gui.Text.Text = "Refue"
-						wait(0.1)
-						gui.Text.Text = "Refuel"
-						wait(0.1)
-						gui.Text.Text = "Refuel t"
-						wait(0.1)
-						gui.Text.Text = "Refuel th"
-						wait(0.1)
-						gui.Text.Text = "Refuel the"
-						wait(0.1)
-						gui.Text.Text = "Refuel the t"
-						wait(0.1)
-						gui.Text.Text = "Refuel the tr"
-						wait(0.1)
-						gui.Text.Text = "Refuel the tra"
-						wait(0.1)
-						gui.Text.Text = "Refuel the trai"
-						wait(0.1)
-						gui.Text.Text = "Refuel the train"
-					end
-				end
-			end
-			workspace.Models.Terain.Train.TrainEnginecar.Darka.Touched:Connect(function(hit)
-				if hit.Parent.Name == "Сanister" then
-					if gui.Text.Text == "Refuel the train" then
-						if pos == 3 then
-							pos = 4
-							text = "Okay, now get going!"
-							gui.Text.Text = "O"
-							wait(0.1)
-							gui.Text.Text = "Ok"
-							wait(0.1)
-							gui.Text.Text = "Oka"
-							wait(0.1)
-							gui.Text.Text = "Okay"
-							wait(0.1)
-							gui.Text.Text = "Okay,"
-							wait(0.1)
-							gui.Text.Text = "Okay, n"
-							wait(0.1)
-							gui.Text.Text = "Okay, no"
-							wait(0.1)
-							gui.Text.Text = "Okay, now "
-							wait(0.1)
-							gui.Text.Text = "Okay, now g"
-							wait(0.1)
-							gui.Text.Text = "Okay, now ge"
-							wait(0.1)
-							gui.Text.Text = "Okay, now get"
-							wait(0.1)
-							gui.Text.Text = "Okay, now get g"
-							wait(0.1)
-							gui.Text.Text = "Okay, now get go"
-							wait(0.1)
-							gui.Text.Text = "Okay, now get goi"
-							wait(0.1)
-							gui.Text.Text = "Okay, now get goin"
-							wait(0.1)
-							gui.Text.Text = "Okay, now get going"
-							wait(0.1)
-							gui.Text.Text = "Okay, now get going!"
-							wait(3)
-							gui:Destroy()
-							wait(30)
-							boolleion = false
-						end
-					end
-				end
-			end)
-		end
-	end)
+	changed=player:GetAttributeChangedSignal("RR_TutorialStage"):Connect(update)
+	gui.Destroying:Once(function() if changed then changed:Disconnect() end end)
+	update()
+	gui.Parent=playerGui
 end
-game.Players.PlayerAdded:Connect(function(player)
-	if boolleion then
-		local pos = 1
-		local gui = game.ReplicatedStorage.GUI.Education:Clone()
-		gui.Text.Text = text
-		wait(5)
-		gui.Parent = player.PlayerGui
-		workspace.Models.Terain.Start.can.Touched:Connect(function(hit)
-			if pos == 1 then
-				toch(hit, gui, pos)
-				pos = 2
-			end
-		end)
-		workspace.Models.Terain.Start.can2.Touched:Connect(function(hit)
-			if pos == 1 then
-				toch(hit, gui, pos)
-				pos = 2
-			end
-		end)
-		workspace.Models.Terain.Start.can3.Touched:Connect(function(hit)
-			if pos == 1 then
-				toch(hit, gui, pos)
-				pos = 2
-			end
-		end)
-	end
-end)
+Players.PlayerAdded:Connect(added)
+for _, player in Players:GetPlayers() do task.spawn(added,player) end

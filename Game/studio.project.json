@@ -1,0 +1,26 @@
+{
+  "tree": {
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "$path": "src/ServerScriptService",
+      "$ignoreUnknownInstances": true
+    },
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "RuRails": {
+        "$path": "src/ReplicatedStorage/RuRails"
+      },
+      "$ignoreUnknownInstances": true
+    },
+    "ReplicatedFirst": {
+      "$className": "ReplicatedFirst",
+      "$ignoreUnknownInstances": true,
+      "RuRailsLoading": {
+        "$path": "../shared/Loading.client.luau"
+      }
+    }
+  },
+  "name": "RuRails Game",
+  "servePort": 34874
+}

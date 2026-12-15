@@ -1,0 +1,1 @@
+-- Replaced by the shared RuRails systems; retained only to preserve model references.
