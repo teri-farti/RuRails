@@ -149,6 +149,6 @@ If you want to support the development, here are my crypto addresses:
 
 ---
 
-[![Play RuRails on Roblox](assets/banner-1.png)](https://www.roblox.com/games/75300993614946/unnamed))
+[![Play RuRails on Roblox](assets/banner-1.png)](https://www.roblox.com/games/75300993614946/unnamed)
 
 **Play RuRails on Roblox:** https://www.roblox.com/games/75300993614946/unnamed)
