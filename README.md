@@ -146,9 +146,3 @@ If you want to support the development, here are my crypto addresses:
 [![Website](https://img.shields.io/badge/Website-000000?style=flat&logo=googlechrome&logoColor=white)](https://teri-farti.github.io/tf_game_page/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/teri-farti)
 [![Roblox](https://img.shields.io/badge/Roblox%20Game-00A2FF?style=flat&logo=roblox&logoColor=white)](https://www.roblox.com/games/75300993614946/unnamed)
-
----
-
-[![Play RuRails on Roblox](assets/banner-1.png)](https://www.roblox.com/games/75300993614946/unnamed)
-
-**Play RuRails on Roblox:** https://www.roblox.com/games/75300993614946/unnamed)
