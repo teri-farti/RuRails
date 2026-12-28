@@ -12,7 +12,7 @@ The repository contains the code exported from both Roblox Studio places on **15
 
 ## Screenshot
 
-[![Boarding zones and party sizes in the railway lobby](docs/screenshots/lobby.png)](docs/screenshots/lobby.png)
+[![Locomotive at the snow-covered station under the platform lights](docs/screenshots/locomotive.jpg)](docs/screenshots/locomotive.jpg)
 
 ---
 
