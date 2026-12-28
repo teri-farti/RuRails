@@ -1,5 +1,9 @@
 # RuRails — Lobby
 
+![Luau](https://img.shields.io/badge/Luau-00A2FF?style=flat&logo=roblox&logoColor=white)
+![Roblox Studio](https://img.shields.io/badge/Roblox%20Studio-000000?style=flat&logo=robloxstudio&logoColor=white)
+![Rojo 7.7.0](https://img.shields.io/badge/Rojo%207.7.0-E13835?style=flat)
+
 Studio place: **Рельсы [Alpha]**. Contains **128 scripts**: 111 Script, 10 LocalScript, 7 ModuleScript.
 
 From the repository root:

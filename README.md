@@ -1,12 +1,18 @@
 # RuRails
 
-![Luau](https://img.shields.io/badge/Luau-00A2FF?logo=roblox&logoColor=white)
-![Roblox Studio](https://img.shields.io/badge/Roblox%20Studio-000000?logo=robloxstudio&logoColor=white)
-![Rojo](https://img.shields.io/badge/Rojo-7.7.0-E13835)
+![Luau](https://img.shields.io/badge/Luau-00A2FF?style=flat&logo=roblox&logoColor=white)
+![Roblox Studio](https://img.shields.io/badge/Roblox%20Studio-000000?style=flat&logo=robloxstudio&logoColor=white)
+![Rojo](https://img.shields.io/badge/Rojo%207.7.0-E13835?style=flat)
+![Multiplayer](https://img.shields.io/badge/Multiplayer-0078D6?style=flat)
+![Procedural World](https://img.shields.io/badge/Procedural%20World-8A2BE2?style=flat)
 
 **RuRails** is a multiplayer Roblox train adventure built with **Luau**, developed by **teri-farti — tf_game**. A dedicated lobby brings players together before their journey through a generated railway world.
 
 The repository contains the code exported from both Roblox Studio places on **15 December 2026**, with a separate Rojo project for each place. The gameplay implementation now uses shared services and CollectionService tags for item physics, enemy lifecycle, lighting, train controls and input.
+
+## Screenshot
+
+[![Boarding zones and party sizes in the railway lobby](docs/screenshots/lobby.png)](docs/screenshots/lobby.png)
 
 ---
 
